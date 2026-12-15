@@ -1,0 +1,540 @@
+Day,Time,Section,Program,Department,Semester,Strength,Subject,Type,Teacher,Room,Building,Room Capacity
+Monday,08:30 - 10:00,BSAI-1st,BSAI,Artificial Intelligence,1,55,Pre Math-I,Theory,Dr. Aqsa Nazir,CS-2,CS Dept,70
+Monday,08:30 - 10:00,BSAI-2,BSAI,Artificial Intelligence,2,50,DLD-T,Theory,Ms. Kalsoom Fatima,Old-DLD,Old DLD,50
+Monday,08:30 - 10:00,BSAI-3A,BSAI,Artificial Intelligence,3,40,Data Structures-Lab,Lab,Mr. Syead Ali Hamza,CS-14,CS Dept,40
+Monday,08:30 - 10:00,BSAI-4th,BSAI,Artificial Intelligence,4,45,Advance Statistics,Theory,Ms. Misbah Chaudhry,ENG-2,English Dept,45
+Monday,08:30 - 10:00,BSCS-1A,BSCS,Computer Science,1,45,Pakistan Studies,Theory,Dr. Muhammad Nawaz,ENG-3,English Dept,45
+Monday,08:30 - 10:00,BSCS-1B,BSCS,Computer Science,1,45,PF-Lab,Lab,Mr. H.M. Adnan Asghar,ENG-5,English Dept,45
+Monday,08:30 - 10:00,BSCS-2,BSCS,Computer Science,2,55,OOP-Lab,Lab,Mr. Hamid Nawaz,CS-3,CS Dept,70
+Monday,08:30 - 10:00,BSCS-3A,BSCS,Computer Science,3,40,Data Structures-T,Theory,Mr. Aized Amin Soofi,CS-6,CS Dept,40
+Monday,08:30 - 10:00,BSCS-3B,BSCS,Computer Science,3,40,Data Structures-T,Theory,Mr. Asad Shakoor,CS-16,CS Dept,40
+Monday,08:30 - 10:00,BSCS-5A,BSCS,Computer Science,5,40,Computer Architecture-Lab,Lab,Ms. Sajeela Bano,CS-7,CS Dept,40
+Monday,08:30 - 10:00,BSCS-6th,BSCS,Computer Science,6,44,Computer Networks-T,Theory,Ms. Hina Zafar,ENG-8,English Dept,45
+Monday,08:30 - 10:00,BSCS-8th,BSCS,Computer Science,8,36,Economics for Computing,Theory,Mr. Hassan Raza,CS-9,CS Dept,40
+Monday,08:30 - 10:00,BSIT-1st,BSIT,Information Technology,1,54,Programming Fundamentals-Lab,Lab,Ms. Noor Eman,CS-4,CS Dept,70
+Monday,08:30 - 10:00,BSIT-2nd,BSIT,Information Technology,2,45,Discrete Structures,Theory,Dr. Muhammad Abdul Basit,ENG-6,English Dept,45
+Monday,08:30 - 10:00,BSIT-5th,BSIT,Information Technology,5,40,Digital Logic Design,Theory,Ms. Sana Saeed,CS-5,CS Dept,40
+Monday,08:30 - 10:00,BSIT-6th,BSIT,Information Technology,6,40,Mobile Application Development-Lab,Lab,Mr. Zubair Afzal,CS-13,CS Dept,40
+Monday,08:30 - 10:00,BSIT-7th,BSIT,Information Technology,7,38,Computer Organization & Assembly Language,Theory,Mr. Usman Rasheed,CS-8,CS Dept,40
+Monday,08:30 - 10:00,BSIT-8th,BSIT,Information Technology,8,35,Fundamentals of DevOps,Theory,Dr. Naeem Raza,MS-1,MS Dept,40
+Monday,08:30 - 10:00,BSSE-1st,BSSE,Software Engineering,1,56,Applied Physics,Theory,Dr. Tahira Ahmed,CS-1,CS Dept,70
+Monday,08:30 - 10:00,BSSE-2nd,BSSE,Software Engineering,2,45,Discrete Structures,Theory,Mr. Rao Umer Farooq,ENG-4,English Dept,45
+Monday,08:30 - 10:00,BSSE-3rd (A),BSSE,Software Engineering,3,40,Holy Quran,Theory,Dr. Innayat Ullah,CS-10,CS Dept,40
+Monday,08:30 - 10:00,BSSE-3rd (B),BSSE,Software Engineering,3,40,Computer Networks,Theory,Ms. Saba Akram,CS-15,CS Dept,40
+Monday,08:30 - 10:00,BSSE-4th,BSSE,Software Engineering,4,45,Database Systems Lab,Lab,Mr. Salman Shahid,ENG-1,English Dept,45
+Monday,08:30 - 10:00,BSSE-5th (A),BSSE,Software Engineering,5,40,Web Engineering,Theory,Mr. Ahsan Aftab,CS-11,CS Dept,40
+Monday,08:30 - 10:00,BSSE-5th (B),BSSE,Software Engineering,5,40,Web Engineering,Theory,Ms. Naila Nawaz,CS-12,CS Dept,40
+Monday,08:30 - 10:00,BSSE-6th,BSSE,Software Engineering,6,44,Mobile Application Development,Theory,Mr. Ehtisham Hassan,ENG-7,English Dept,45
+Monday,10:00 - 11:30,BSAI-1st,BSAI,Artificial Intelligence,1,55,Islamic Studies,Theory,Mr. Kaleem Abbas,CS-2,CS Dept,70
+Monday,10:00 - 11:30,BSAI-2,BSAI,Artificial Intelligence,2,50,OOP-Lab,Lab,Ms. Sehar Elahi,Old-DLD,Old DLD,50
+Monday,10:00 - 11:30,BSAI-3A,BSAI,Artificial Intelligence,3,40,Professional Practices,Theory,Mr. Naveed Anjum,CS-12,CS Dept,40
+Monday,10:00 - 11:30,BSAI-4th,BSAI,Artificial Intelligence,4,45,Artificial Intelligence-T,Theory,Mr. Usama Shazore,ENG-2,English Dept,45
+Monday,10:00 - 11:30,BSCS-1A,BSCS,Computer Science,1,45,PF-T,Theory,Mr. Muhammad Sami Aqeel,ENG-4,English Dept,45
+Monday,10:00 - 11:30,BSCS-1B,BSCS,Computer Science,1,45,AICT-T,Theory,Ms. Ayesha Ayub,ENG-1,English Dept,45
+Monday,10:00 - 11:30,BSCS-2,BSCS,Computer Science,2,55,Calculus and Analytical Geometry,Theory,Dr. Rabia,CS-3,CS Dept,70
+Monday,10:00 - 11:30,BSCS-3B,BSCS,Computer Science,3,40,Linear Algebra,Theory,Ms. Tayyeba Shahzadi,CS-5,CS Dept,40
+Monday,10:00 - 11:30,BSCS-6th,BSCS,Computer Science,6,44,Machine Learning-T,Theory,Ms. Saira Ishtiaq,ENG-7,English Dept,45
+Monday,10:00 - 11:30,BSIT-1st,BSIT,Information Technology,1,54,Functional English,Theory,Ms. Zubia Shakeel,CS-4,CS Dept,70
+Monday,10:00 - 11:30,BSIT-2nd,BSIT,Information Technology,2,45,Object Oriented Programming,Theory,Ms. Sara Naeem,ENG-5,English Dept,45
+Monday,10:00 - 11:30,BSIT-4th,BSIT,Information Technology,4,44,Multivariable Calculus,Theory,Ms. Nousheen Zafar,ENG-8,English Dept,45
+Monday,10:00 - 11:30,BSIT-5th,BSIT,Information Technology,5,40,System & Network Administration,Theory,Ms. Ambreen Ramay,CS-16,CS Dept,40
+Monday,10:00 - 11:30,BSIT-6th,BSIT,Information Technology,6,40,Artificial Intelligence,Theory,Mr. Awais Shaukat,CS-13,CS Dept,40
+Monday,10:00 - 11:30,BSIT-8th,BSIT,Information Technology,8,35,Chinese Foreign Language,Theory,Mr. Muhammad Arshad,CS-6,CS Dept,40
+Monday,10:00 - 11:30,BSSE-1st,BSSE,Software Engineering,1,56,AICT-Lab,Lab,Ms. Faiza,CS-1,CS Dept,70
+Monday,10:00 - 11:30,BSSE-2nd,BSSE,Software Engineering,2,45,Expository Writing,Theory,Ms. Rubeela Alam,ENG-6,English Dept,45
+Monday,10:00 - 11:30,BSSE-3rd (A),BSSE,Software Engineering,3,40,Software Requirement Engineering-Lab,Lab,Mr. Muhammad Umer Ghani,CS-14,CS Dept,40
+Monday,10:00 - 11:30,BSSE-3rd (B),BSSE,Software Engineering,3,40,Professional Practices,Theory,Ms. Sehrish Maqbool,CS-15,CS Dept,40
+Monday,10:00 - 11:30,BSSE-4th,BSSE,Software Engineering,4,45,Database Systems,Theory,Ms. Bushra Majeed,ENG-3,English Dept,45
+Monday,10:00 - 11:30,BSSE-5th (A),BSSE,Software Engineering,5,40,Software Construction and Development,Theory,Ms. Rabia Maqbool,CS-11,CS Dept,40
+Monday,10:00 - 11:30,BSSE-5th (B),BSSE,Software Engineering,5,40,Human Computer Interaction & Computer Graphics,Theory,Mr. Muhammad Umar,CS-10,CS Dept,40
+Monday,11:30 - 01:00,BSAI-1st,BSAI,Artificial Intelligence,1,55,AICT-Lab,Lab,Ms. Kainat Amjad,CS-2,CS Dept,70
+Monday,11:30 - 01:00,BSAI-2,BSAI,Artificial Intelligence,2,50,Pre Math-II,Theory,Dr. Aqsa Nazir,Old-DLD,Old DLD,50
+Monday,11:30 - 01:00,BSAI-3A,BSAI,Artificial Intelligence,3,40,Statistics and Probability,Theory,Ms. Misbah Chaudhry,CS-11,CS Dept,40
+Monday,11:30 - 01:00,BSAI-3B,BSAI,Artificial Intelligence,3,40,Data Structures-T,Theory,Mr. H.M. Adnan Asghar,CS-5,CS Dept,40
+Monday,11:30 - 01:00,BSAI-4th,BSAI,Artificial Intelligence,4,45,Digital Marketing,Theory,Mr. Muhammad Azeem,ENG-2,English Dept,45
+Monday,11:30 - 01:00,BSAI-5th,BSAI,Artificial Intelligence,5,42,KR & R-Lab,Lab,Mr. Salman Shahid,ENG-7,English Dept,45
+Monday,11:30 - 01:00,BSCS-2,BSCS,Computer Science,2,55,Civics and Comm. Engt.,Theory,Ms. Fatima Nisar,CS-3,CS Dept,70
+Monday,11:30 - 01:00,BSCS-3A,BSCS,Computer Science,3,40,DLD-T,Theory,Ms. Sana Saeed,CS-16,CS Dept,40
+Monday,11:30 - 01:00,BSCS-3B,BSCS,Computer Science,3,40,Digital Marketing,Theory,Mr. Rao Umer Farooq,CS-14,CS Dept,40
+Monday,11:30 - 01:00,BSCS-5A,BSCS,Computer Science,5,40,Web Engineering,Theory,Mr. Ahsan Aftab,CS-13,CS Dept,40
+Monday,11:30 - 01:00,BSCS-5B,BSCS,Computer Science,5,40,Multivariable Calculus,Theory,Dr. Muhammad Abdul Basit,CS-15,CS Dept,40
+Monday,11:30 - 01:00,BSCS-6th,BSCS,Computer Science,6,44,Technical and Business Writing,Theory,Ms. Aneela Zaheer,ENG-6,English Dept,45
+Monday,11:30 - 01:00,BSCS-7th,BSCS,Computer Science,7,38,SW Testing & QA-T,Theory,Ms. Saba Akram,CS-9,CS Dept,40
+Monday,11:30 - 01:00,BSIT-1st,BSIT,Information Technology,1,54,Applied Physics,Theory,Dr. Tahira Ahmed,CS-4,CS Dept,70
+Monday,11:30 - 01:00,BSIT-2nd,BSIT,Information Technology,2,45,Software Engineering,Theory,Mr. Subhan Arif,ENG-3,English Dept,45
+Monday,11:30 - 01:00,BSIT-3rd,BSIT,Information Technology,3,42,Digital Logic Design,Theory,Ms. Kalsoom Fatima,ENG-8,English Dept,45
+Monday,11:30 - 01:00,BSIT-4th,BSIT,Information Technology,4,44,Operating System,Theory,Mr. Hamid Nawaz,ENG-4,English Dept,45
+Monday,11:30 - 01:00,BSIT-6th,BSIT,Information Technology,6,40,Mobile Application Development,Theory,Mr. Ehtisham Hassan,CS-12,CS Dept,40
+Monday,11:30 - 01:00,BSIT-7th,BSIT,Information Technology,7,38,Parallel and Distributed Computing,Theory,Ms. Naila Nawaz,CS-7,CS Dept,40
+Monday,11:30 - 01:00,BSSE-1st,BSSE,Software Engineering,1,56,AICT,Theory,Dr. Muhammad Arslan Rauf,CS-1,CS Dept,70
+Monday,11:30 - 01:00,BSSE-2nd,BSSE,Software Engineering,2,45,Ideology and Constitution of Pakistan,Theory,Dr. Muhammad Nawaz,ENG-1,English Dept,45
+Monday,11:30 - 01:00,BSSE-3rd (B),BSSE,Software Engineering,3,40,Holy Quran,Theory,Dr. Innayat Ullah,CS-10,CS Dept,40
+Monday,11:30 - 01:00,BSSE-5th (A),BSSE,Software Engineering,5,40,Analysis of Algorithm,Theory,Dr. Muhammad Pervez Akhtar,CS-6,CS Dept,40
+Monday,11:30 - 01:00,BSSE-6th,BSSE,Software Engineering,6,44,Artificial Intelligence-Lab,Lab,Ms. Noor Eman,ENG-5,English Dept,45
+Monday,11:30 - 01:00,BSSE-7th,BSSE,Software Engineering,7,38,Parallel and Distributed Computing,Theory,Ms. Hina Zafar,CS-8,CS Dept,40
+Monday,01:30 - 03:00,BSAI-2,BSAI,Artificial Intelligence,2,50,Expository Writing,Theory,Ms. Mahin Bhatti,Old-DLD,Old DLD,50
+Monday,01:30 - 03:00,BSAI-3B,BSAI,Artificial Intelligence,3,40,Programming for AI,Theory,Ms. Saira Ishtiaq,CS-10,CS Dept,40
+Monday,01:30 - 03:00,BSAI-5th,BSAI,Artificial Intelligence,5,42,KR & R-T,Theory,Mr. Zubair Afzal,ENG-3,English Dept,45
+Monday,01:30 - 03:00,BSCS-4,BSCS,Computer Science,4,52,Artificial Intelligence LAB,Lab,Mr. Usama Shazore,CS-2,CS Dept,70
+Monday,01:30 - 03:00,BSCS-5A,BSCS,Computer Science,5,40,Operating System-T,Theory,Ms. Ayesha Ayub,CS-14,CS Dept,40
+Monday,01:30 - 03:00,BSCS-6th,BSCS,Computer Science,6,44,Advanced DBMS-Lab,Lab,Ms. Bushra Majeed,ENG-1,English Dept,45
+Monday,01:30 - 03:00,BSIT-1st,BSIT,Information Technology,1,54,Islamic Studies,Theory,Mr. Kaleem Abbas,CS-1,CS Dept,70
+Monday,01:30 - 03:00,BSIT-3rd,BSIT,Information Technology,3,42,Professional Practices,Theory,Mr. Asad Shakoor,ENG-4,English Dept,45
+Monday,01:30 - 03:00,BSIT-4th,BSIT,Information Technology,4,44,Civics and Community Engagement,Theory,Ms. Tayyeba Shahzadi,ENG-2,English Dept,45
+Monday,01:30 - 03:00,BSIT-6th,BSIT,Information Technology,6,40,Web Technologies-Lab,Lab,Ms. Naila Batool,CS-15,CS Dept,40
+Monday,01:30 - 03:00,BSIT-7th,BSIT,Information Technology,7,38,Virtual System Services,Theory,Ms. Ambreen Ramay,CS-5,CS Dept,40
+Monday,01:30 - 03:00,BSSE-3rd (A),BSSE,Software Engineering,3,40,Linear Algebra,Theory,Dr. Rabia,CS-11,CS Dept,40
+Monday,01:30 - 03:00,BSSE-5th (A),BSSE,Software Engineering,5,40,Human Computer Interaction & Computer Graphics,Theory,Mr. Muhammad Umar,CS-12,CS Dept,40
+Monday,01:30 - 03:00,BSSE-5th (B),BSSE,Software Engineering,5,40,Software Construction and Development,Theory,Ms. Rabia Maqbool,CS-13,CS Dept,40
+Monday,01:30 - 03:00,BSSE-7th,BSSE,Software Engineering,7,38,Computer Organization & Assembly Language-Lab,Lab,Ms. Sehar Elahi,CS-16,CS Dept,40
+Monday,03:00 - 04:30,BSAI-5th,BSAI,Artificial Intelligence,5,42,COAL-T,Theory,Mr. Usman Rasheed,ENG-5,English Dept,45
+Monday,03:00 - 04:30,BSCS-1A,BSCS,Computer Science,1,45,Applied Physics,Theory,Dr. Tahira Ahmed,ENG-2,English Dept,45
+Monday,03:00 - 04:30,BSCS-1B,BSCS,Computer Science,1,45,Pre Math-I,Theory,Dr. Aqsa Nazir,ENG-1,English Dept,45
+Monday,03:00 - 04:30,BSCS-3A,BSCS,Computer Science,3,40,Fehm-e-Quran 1,Theory,Dr. Innayat Ullah,CS-10,CS Dept,40
+Monday,03:00 - 04:30,BSCS-4,BSCS,Computer Science,4,52,Software Engineering,Theory,Mr. Salman Khizer,CS-1,CS Dept,70
+Monday,03:00 - 04:30,BSCS-5B,BSCS,Computer Science,5,40,Statistics and Probability,Theory,Ms. Misbah Chaudhry,CS-11,CS Dept,40
+Monday,03:00 - 04:30,BSCS-7th,BSCS,Computer Science,7,38,P&DC,Theory,Ms. Hina Zafar,CS-13,CS Dept,40
+Monday,03:00 - 04:30,BSCS-8th,BSCS,Computer Science,8,36,P&DC,Theory,Ms. Naila Nawaz,CS-15,CS Dept,40
+Monday,03:00 - 04:30,BSIT-1st,BSIT,Information Technology,1,54,Pakistan Studies,Theory,Dr. Muhammad Arslan Rauf,CS-2,CS Dept,70
+Monday,03:00 - 04:30,BSIT-3rd,BSIT,Information Technology,3,42,Data Structures,Theory,Mr. Aized Amin Soofi,ENG-4,English Dept,45
+Monday,03:00 - 04:30,BSSE-4th,BSSE,Software Engineering,4,45,Civics and Community Engagement,Theory,Ms. Fatima Nisar,ENG-3,English Dept,45
+Monday,03:00 - 04:30,BSSE-7th,BSSE,Software Engineering,7,38,Software Project Management,Theory,Mr. Ehtisham Hassan,CS-12,CS Dept,40
+Monday,03:00 - 04:30,BSSE-8th,BSSE,Software Engineering,8,36,Final Year Project,Theory,Mr. Salman Shahid,CS-14,CS Dept,40
+Monday,04:30 - 06:00,BSAI-3B,BSAI,Artificial Intelligence,3,40,Programming for AI-Lab,Lab,Ms. Saira Ishtiaq,CS-10,CS Dept,40
+Monday,04:30 - 06:00,BSCS-1B,BSCS,Computer Science,1,45,Islamic Studies,Theory,Mr. Kaleem Abbas,ENG-1,English Dept,45
+Monday,04:30 - 06:00,BSCS-4,BSCS,Computer Science,4,52,COAL-T,Theory,Mr. Awais Shaukat,CS-1,CS Dept,70
+Monday,04:30 - 06:00,BSCS-5B,BSCS,Computer Science,5,40,Operating System-T,Theory,Mr. Hamid Nawaz,CS-11,CS Dept,40
+Monday,04:30 - 06:00,BSCS-7th,BSCS,Computer Science,7,38,HCI & CG-T,Theory,Mr. Muhammad Umar,CS-13,CS Dept,40
+Monday,04:30 - 06:00,BSIT-5th,BSIT,Information Technology,5,40,Database Administration & Management,Theory,Mr. Asad Shakoor,CS-12,CS Dept,40
+Monday,04:30 - 06:00,BSSE-6th,BSSE,Software Engineering,6,44,Visual Programming-Lab,Lab,Mr. Usama Shazore,ENG-2,English Dept,45
+Monday,04:30 - 06:00,BSSE-8th,BSSE,Software Engineering,8,36,Application Development,Theory,Mr. Ahsan Aftab,CS-14,CS Dept,40
+Tuesday,08:30 - 10:00,BSAI-1st,BSAI,Artificial Intelligence,1,55,Applied Physics,Theory,Dr. Tahira Ahmed,CS-2,CS Dept,70
+Tuesday,08:30 - 10:00,BSAI-2,BSAI,Artificial Intelligence,2,50,Fehm-e-Quran 1,Theory,Dr. Innayat Ullah,Old-DLD,Old DLD,50
+Tuesday,08:30 - 10:00,BSAI-3A,BSAI,Artificial Intelligence,3,40,Programming for AI,Theory,Ms. Saira Ishtiaq,CS-12,CS Dept,40
+Tuesday,08:30 - 10:00,BSAI-3B,BSAI,Artificial Intelligence,3,40,Data Structures-T,Theory,Mr. H.M. Adnan Asghar,CS-6,CS Dept,40
+Tuesday,08:30 - 10:00,BSAI-4th,BSAI,Artificial Intelligence,4,45,Advance Statistics,Theory,Ms. Misbah Chaudhry,ENG-1,English Dept,45
+Tuesday,08:30 - 10:00,BSCS-1A,BSCS,Computer Science,1,45,AICT-T,Theory,Ms. Kainat Amjad,ENG-3,English Dept,45
+Tuesday,08:30 - 10:00,BSCS-1B,BSCS,Computer Science,1,45,Pakistan Studies,Theory,Dr. Muhammad Arslan Rauf,ENG-4,English Dept,45
+Tuesday,08:30 - 10:00,BSCS-2,BSCS,Computer Science,2,55,Ideology and Constitution of Pakistan,Theory,Dr. Muhammad Nawaz,CS-3,CS Dept,70
+Tuesday,08:30 - 10:00,BSCS-3A,BSCS,Computer Science,3,40,Data Structures-T,Theory,Mr. Aized Amin Soofi,CS-7,CS Dept,40
+Tuesday,08:30 - 10:00,BSCS-3B,BSCS,Computer Science,3,40,Data Structures-T,Theory,Mr. Asad Shakoor,CS-15,CS Dept,40
+Tuesday,08:30 - 10:00,BSCS-5A,BSCS,Computer Science,5,40,Operating System-T,Theory,Ms. Ayesha Ayub,CS-8,CS Dept,40
+Tuesday,08:30 - 10:00,BSCS-5B,BSCS,Computer Science,5,40,Operating System-T,Theory,Mr. Hamid Nawaz,CS-16,CS Dept,40
+Tuesday,08:30 - 10:00,BSCS-7th,BSCS,Computer Science,7,38,HCI & CG-T,Theory,Mr. Muhammad Umar,MS-3,MS Dept,40
+Tuesday,08:30 - 10:00,BSCS-8th,BSCS,Computer Science,8,36,Mobile Application Development,Theory,Mr. Zubair Afzal,MS-4,MS Dept,40
+Tuesday,08:30 - 10:00,BSIT-1st,BSIT,Information Technology,1,54,AICT,Theory,Ms. Rabia Maqbool,CS-4,CS Dept,70
+Tuesday,08:30 - 10:00,BSIT-2nd,BSIT,Information Technology,2,45,Expository Writing,Theory,Ms. Mahin Bhatti,ENG-6,English Dept,45
+Tuesday,08:30 - 10:00,BSIT-4th,BSIT,Information Technology,4,44,Database Systems Lab,Lab,Mr. Salman Shahid,ENG-7,English Dept,45
+Tuesday,08:30 - 10:00,BSIT-5th,BSIT,Information Technology,5,40,Analysis of Algorithm,Theory,Dr. Muhammad Pervez Akhtar,CS-9,CS Dept,40
+Tuesday,08:30 - 10:00,BSIT-6th,BSIT,Information Technology,6,40,IT Infrastructure,Theory,Ms. Ambreen Ramay,CS-5,CS Dept,40
+Tuesday,08:30 - 10:00,BSIT-7th,BSIT,Information Technology,7,38,Computer Organization & Assembly Language,Theory,Mr. Usman Rasheed,MS-2,MS Dept,40
+Tuesday,08:30 - 10:00,BSSE-1st,BSSE,Software Engineering,1,56,Pre Math-1,Theory,Dr. Aqsa Nazir,CS-1,CS Dept,70
+Tuesday,08:30 - 10:00,BSSE-2nd,BSSE,Software Engineering,2,45,Discrete Structures,Theory,Mr. Rao Umer Farooq,ENG-2,English Dept,45
+Tuesday,08:30 - 10:00,BSSE-3rd (A),BSSE,Software Engineering,3,40,Data Structures-Lab,Lab,Mr. Syead Ali Hamza,CS-13,CS Dept,40
+Tuesday,08:30 - 10:00,BSSE-3rd (B),BSSE,Software Engineering,3,40,Computer Networks,Theory,Ms. Saba Akram,CS-14,CS Dept,40
+Tuesday,08:30 - 10:00,BSSE-4th,BSSE,Software Engineering,4,45,Digital Logic Design,Theory,Ms. Sana Saeed,ENG-5,English Dept,45
+Tuesday,08:30 - 10:00,BSSE-5th (A),BSSE,Software Engineering,5,40,Web Engineering,Theory,Mr. Ahsan Aftab,CS-10,CS Dept,40
+Tuesday,08:30 - 10:00,BSSE-5th (B),BSSE,Software Engineering,5,40,Digital Logic Design,Theory,Ms. Kalsoom Fatima,CS-11,CS Dept,40
+Tuesday,08:30 - 10:00,BSSE-6th,BSSE,Software Engineering,6,44,Mobile Application Development,Theory,Mr. Ehtisham Hassan,ENG-8,English Dept,45
+Tuesday,08:30 - 10:00,BSSE-7th,BSSE,Software Engineering,7,38,Software Testing,Theory,Mr. Naveed Anjum,MS-1,MS Dept,40
+Tuesday,08:30 - 10:00,BSSE-8th,BSSE,Software Engineering,8,36,Chinese Foreign Language,Theory,Mr. Muhammad Arshad,MS-5,MS Dept,40
+Tuesday,10:00 - 11:30,BSAI-1st,BSAI,Artificial Intelligence,1,55,PF-T,Theory,Ms. Naila Nawaz,CS-2,CS Dept,70
+Tuesday,10:00 - 11:30,BSAI-2,BSAI,Artificial Intelligence,2,50,Calculus and Analytical Geometry,Theory,Dr. Rabia,Old-DLD,Old DLD,50
+Tuesday,10:00 - 11:30,BSAI-3A,BSAI,Artificial Intelligence,3,40,Multivariable Calculus,Theory,Dr. Muhammad Abdul Basit,CS-10,CS Dept,40
+Tuesday,10:00 - 11:30,BSAI-4th,BSAI,Artificial Intelligence,4,45,Linear Algebra,Theory,Ms. Nousheen Zafar,ENG-2,English Dept,45
+Tuesday,10:00 - 11:30,BSCS-1A,BSCS,Computer Science,1,45,Functional English,Theory,Ms. Maida Zafar,ENG-6,English Dept,45
+Tuesday,10:00 - 11:30,BSCS-1B,BSCS,Computer Science,1,45,Functional English,Theory,Ms. Rubeela Alam,ENG-4,English Dept,45
+Tuesday,10:00 - 11:30,BSCS-2,BSCS,Computer Science,2,55,OOP-T,Theory,Ms. Sara Naeem,CS-3,CS Dept,70
+Tuesday,10:00 - 11:30,BSCS-5B,BSCS,Computer Science,5,40,Computer Architecture,Theory,Ms. Sajeela Bano,CS-16,CS Dept,40
+Tuesday,10:00 - 11:30,BSCS-6th,BSCS,Computer Science,6,44,Computer Networks-T,Theory,Ms. Hina Zafar,ENG-7,English Dept,45
+Tuesday,10:00 - 11:30,BSIT-1st,BSIT,Information Technology,1,54,Programming Fundamentals,Theory,Ms. Sehrish Maqbool,CS-4,CS Dept,70
+Tuesday,10:00 - 11:30,BSIT-2nd,BSIT,Information Technology,2,45,Pre Math II,Theory,Dr. Aqsa Nazir,ENG-1,English Dept,45
+Tuesday,10:00 - 11:30,BSIT-4th,BSIT,Information Technology,4,44,Operating System Lab,Lab,Ms. Faiza,ENG-8,English Dept,45
+Tuesday,10:00 - 11:30,BSIT-6th,BSIT,Information Technology,6,40,Artificial Intelligence,Theory,Mr. Awais Shaukat,CS-13,CS Dept,40
+Tuesday,10:00 - 11:30,BSIT-7th,BSIT,Information Technology,7,38,Internet of Things,Theory,Dr. Naeem Raza,CS-5,CS Dept,40
+Tuesday,10:00 - 11:30,BSIT-8th,BSIT,Information Technology,8,35,Final Year Project,Theory,Mr. Salman Shahid,CS-6,CS Dept,40
+Tuesday,10:00 - 11:30,BSSE-1st,BSSE,Software Engineering,1,56,Islamic Studies,Theory,Mr. Kaleem Abbas,CS-1,CS Dept,70
+Tuesday,10:00 - 11:30,BSSE-2nd,BSSE,Software Engineering,2,45,Software Engineering,Theory,Mr. Salman Khizer,ENG-5,English Dept,45
+Tuesday,10:00 - 11:30,BSSE-3rd (A),BSSE,Software Engineering,3,40,Software Requirement Engineering,Theory,Mr. Muhammad Umer Ghani,CS-14,CS Dept,40
+Tuesday,10:00 - 11:30,BSSE-3rd (B),BSSE,Software Engineering,3,40,Intro. to Psychology,Theory,Ms. Aneela Nazir,CS-15,CS Dept,40
+Tuesday,10:00 - 11:30,BSSE-4th,BSSE,Software Engineering,4,45,Database Systems,Theory,Ms. Bushra Majeed,ENG-3,English Dept,45
+Tuesday,10:00 - 11:30,BSSE-5th (A),BSSE,Software Engineering,5,40,Digital Logic Lab,Lab,Ms. Sehar Elahi,CS-11,CS Dept,40
+Tuesday,10:00 - 11:30,BSSE-5th (B),BSSE,Software Engineering,5,40,HCI & CG Lab,Lab,Ms. Noor Eman,CS-12,CS Dept,40
+Tuesday,11:30 - 01:00,BSAI-1st,BSAI,Artificial Intelligence,1,55,AICT-T,Theory,Ms. Ayesha Ayub,CS-3,CS Dept,70
+Tuesday,11:30 - 01:00,BSAI-2,BSAI,Artificial Intelligence,2,50,OOP-T,Theory,Mr. Hamid Nawaz,Old-DLD,Old DLD,50
+Tuesday,11:30 - 01:00,BSAI-3A,BSAI,Artificial Intelligence,3,40,Data Structures-T,Theory,Mr. Aized Amin Soofi,CS-6,CS Dept,40
+Tuesday,11:30 - 01:00,BSAI-3B,BSAI,Artificial Intelligence,3,40,Data Structures-Lab,Lab,Mr. Syead Ali Hamza,CS-13,CS Dept,40
+Tuesday,11:30 - 01:00,BSAI-4th,BSAI,Artificial Intelligence,4,45,Digital Marketing,Theory,Mr. Muhammad Azeem,ENG-2,English Dept,45
+Tuesday,11:30 - 01:00,BSAI-5th,BSAI,Artificial Intelligence,5,42,Machine Learning-Lab,Lab,Ms. Saira Ishtiaq,ENG-7,English Dept,45
+Tuesday,11:30 - 01:00,BSCS-2,BSCS,Computer Science,2,55,Pre Math-II,Theory,Dr. Aqsa Nazir,CS-2,CS Dept,70
+Tuesday,11:30 - 01:00,BSCS-3B,BSCS,Computer Science,3,40,Digital Marketing,Theory,Mr. Rao Umer Farooq,CS-14,CS Dept,40
+Tuesday,11:30 - 01:00,BSCS-5A,BSCS,Computer Science,5,40,Web Engineering,Theory,Mr. Ahsan Aftab,CS-12,CS Dept,40
+Tuesday,11:30 - 01:00,BSCS-6th,BSCS,Computer Science,6,44,Analysis of Algorithm,Theory,Mr. Naveed Anjum,ENG-5,English Dept,45
+Tuesday,11:30 - 01:00,BSIT-1st,BSIT,Information Technology,1,54,Applied Physics,Theory,Dr. Tahira Ahmed,CS-4,CS Dept,70
+Tuesday,11:30 - 01:00,BSIT-2nd,BSIT,Information Technology,2,45,Ideology and Constitution of Pakistan,Theory,Dr. Muhammad Nawaz,ENG-1,English Dept,45
+Tuesday,11:30 - 01:00,BSIT-3rd,BSIT,Information Technology,3,42,Digital Logic Design,Theory,Ms. Kalsoom Fatima,ENG-8,English Dept,45
+Tuesday,11:30 - 01:00,BSIT-4th,BSIT,Information Technology,4,44,Civics and Community Engagement,Theory,Ms. Tayyeba Shahzadi,ENG-6,English Dept,45
+Tuesday,11:30 - 01:00,BSIT-5th,BSIT,Information Technology,5,40,Digital Logic Design,Theory,Ms. Sana Saeed,CS-16,CS Dept,40
+Tuesday,11:30 - 01:00,BSIT-6th,BSIT,Information Technology,6,40,Probability & Statistics,Theory,Ms. Misbah Chaudhry,CS-11,CS Dept,40
+Tuesday,11:30 - 01:00,BSIT-7th,BSIT,Information Technology,7,38,Software Project Management,Theory,Mr. Ehtisham Hassan,CS-8,CS Dept,40
+Tuesday,11:30 - 01:00,BSSE-1st,BSSE,Software Engineering,1,56,AICT,Theory,Dr. Muhammad Arslan Rauf,CS-1,CS Dept,70
+Tuesday,11:30 - 01:00,BSSE-3rd (A),BSSE,Software Engineering,3,40,Holy Quran,Theory,Dr. Innayat Ullah,CS-10,CS Dept,40
+Tuesday,11:30 - 01:00,BSSE-4th,BSSE,Software Engineering,4,45,Civics and Community Engagement,Theory,Ms. Fatima Nisar,ENG-3,English Dept,45
+Tuesday,11:30 - 01:00,BSSE-5th (A),BSSE,Software Engineering,5,40,Software Construction and Development,Theory,Ms. Rabia Maqbool,CS-15,CS Dept,40
+Tuesday,11:30 - 01:00,BSSE-5th (B),BSSE,Software Engineering,5,40,Analysis of Algorithm,Theory,Mr. Usman Rasheed,CS-5,CS Dept,40
+Tuesday,11:30 - 01:00,BSSE-6th,BSSE,Software Engineering,6,44,Software Quality Engineering,Theory,Mr. Muhammad Umar,ENG-4,English Dept,45
+Tuesday,11:30 - 01:00,BSSE-7th,BSSE,Software Engineering,7,38,Final Year Project,Theory,Mr. Salman Shahid,CS-7,CS Dept,40
+Tuesday,01:30 - 03:00,BSAI-1st,BSAI,Artificial Intelligence,1,55,Functional English,Theory,Ms. Maida Zafar,CS-2,CS Dept,70
+Tuesday,01:30 - 03:00,BSAI-3B,BSAI,Artificial Intelligence,3,40,Professional Practices,Theory,Ms. Sehrish Maqbool,CS-13,CS Dept,40
+Tuesday,01:30 - 03:00,BSAI-5th,BSAI,Artificial Intelligence,5,42,ANN & DL-Lab,Lab,Ms. Naila Nawaz,ENG-6,English Dept,45
+Tuesday,01:30 - 03:00,BSCS-1A,BSCS,Computer Science,1,45,Islamic Studies,Theory,Mr. Kaleem Abbas,ENG-1,English Dept,45
+Tuesday,01:30 - 03:00,BSCS-3A,BSCS,Computer Science,3,40,Database Systems-T,Theory,Mr. Salman Khizer,CS-15,CS Dept,40
+Tuesday,01:30 - 03:00,BSCS-3B,BSCS,Computer Science,3,40,DLD-T,Theory,Ms. Kainat Amjad,CS-16,CS Dept,40
+Tuesday,01:30 - 03:00,BSCS-4,BSCS,Computer Science,4,52,Professional Practices,Theory,Mr. Asad Shakoor,CS-4,CS Dept,70
+Tuesday,01:30 - 03:00,BSCS-5A,BSCS,Computer Science,5,40,Multivariable Calculus,Theory,Dr. Muhammad Abdul Basit,CS-12,CS Dept,40
+Tuesday,01:30 - 03:00,BSCS-6th,BSCS,Computer Science,6,44,Advanced DBMS,Theory,Ms. Bushra Majeed,ENG-4,English Dept,45
+Tuesday,01:30 - 03:00,BSCS-7th,BSCS,Computer Science,7,38,P&DC-Lab,Lab,Ms. Faiza,CS-6,CS Dept,40
+Tuesday,01:30 - 03:00,BSIT-1st,BSIT,Information Technology,1,54,Functional English,Theory,Ms. Zubia Shakeel,CS-3,CS Dept,70
+Tuesday,01:30 - 03:00,BSIT-3rd,BSIT,Information Technology,3,42,Computer Networks,Theory,Ms. Saba Akram,ENG-7,English Dept,45
+Tuesday,01:30 - 03:00,BSIT-4th,BSIT,Information Technology,4,44,Entrepreneurship,Theory,Ms. Saba Tanveer,ENG-5,English Dept,45
+Tuesday,01:30 - 03:00,BSIT-5th,BSIT,Information Technology,5,40,Digital Marketing,Theory,Ms. Sara Naeem,CS-14,CS Dept,40
+Tuesday,01:30 - 03:00,BSSE-1st,BSSE,Software Engineering,1,56,Functional English,Theory,Ms. Mahin Bhatti,CS-1,CS Dept,70
+Tuesday,01:30 - 03:00,BSSE-2nd,BSSE,Software Engineering,2,45,Calculus & Analytical Geometry,Theory,Dr. Rabia,ENG-2,English Dept,45
+Tuesday,01:30 - 03:00,BSSE-3rd (B),BSSE,Software Engineering,3,40,Linear Algebra,Theory,Ms. Nousheen Zafar,CS-11,CS Dept,40
+Tuesday,01:30 - 03:00,BSSE-5th (A),BSSE,Software Engineering,5,40,Analysis of Algorithm,Theory,Dr. Muhammad Pervez Akhtar,CS-5,CS Dept,40
+Tuesday,01:30 - 03:00,BSSE-5th (B),BSSE,Software Engineering,5,40,Computer Networks,Theory,Ms. Hina Zafar,CS-10,CS Dept,40
+Tuesday,01:30 - 03:00,BSSE-6th,BSSE,Software Engineering,6,44,Visual Programming,Theory,Mr. Usama Shazore,ENG-3,English Dept,45
+Tuesday,03:00 - 04:30,BSAI-3A,BSAI,Artificial Intelligence,3,40,Statistics and Probability,Theory,Ms. Misbah Chaudhry,CS-11,CS Dept,40
+Tuesday,03:00 - 04:30,BSAI-3B,BSAI,Artificial Intelligence,3,40,FQ II,Theory,Dr. Innayat Ullah,CS-10,CS Dept,40
+Tuesday,03:00 - 04:30,BSAI-5th,BSAI,Artificial Intelligence,5,42,COAL-T,Theory,Mr. Usman Rasheed,ENG-3,English Dept,45
+Tuesday,03:00 - 04:30,BSCS-1A,BSCS,Computer Science,1,45,Pre Math-I,Theory,Dr. Aqsa Nazir,ENG-1,English Dept,45
+Tuesday,03:00 - 04:30,BSCS-1B,BSCS,Computer Science,1,45,Applied Physics,Theory,Dr. Tahira Ahmed,ENG-2,English Dept,45
+Tuesday,03:00 - 04:30,BSCS-3B,BSCS,Computer Science,3,40,Linear Algebra,Theory,Ms. Tayyeba Shahzadi,CS-15,CS Dept,40
+Tuesday,03:00 - 04:30,BSCS-4,BSCS,Computer Science,4,52,Advanced Programming (VP),Theory,Mr. Zubair Afzal,CS-1,CS Dept,70
+Tuesday,03:00 - 04:30,BSCS-5B,BSCS,Computer Science,5,40,Web Engineering-Lab,Lab,Mr. Ahsan Aftab,CS-12,CS Dept,40
+Tuesday,03:00 - 04:30,BSIT-3rd,BSIT,Information Technology,3,42,Intro. to Psychology,Theory,Ms. Aneela Nazir,ENG-4,English Dept,45
+Tuesday,03:00 - 04:30,BSIT-5th,BSIT,Information Technology,5,40,Information Security,Theory,Mr. Rao Umer Farooq,CS-13,CS Dept,40
+Tuesday,03:00 - 04:30,BSIT-7th,BSIT,Information Technology,7,38,Final Year Project,Theory,Mr. Salman Shahid,CS-16,CS Dept,40
+Tuesday,03:00 - 04:30,BSSE-3rd (B),BSSE,Software Engineering,3,40,Software Requirement Engineering,Theory,Mr. Muhammad Umer Ghani,CS-14,CS Dept,40
+Tuesday,03:00 - 04:30,BSSE-7th,BSSE,Software Engineering,7,38,Web Engineering-Lab,Lab,Mr. Syead Ali Hamza,CS-5,CS Dept,40
+Tuesday,04:30 - 06:00,BSAI-5th,BSAI,Artificial Intelligence,5,42,Accounting Fundamentals,Theory,Mr. Muhammad Mounas Samim,ENG-3,English Dept,45
+Tuesday,04:30 - 06:00,BSCS-1B,BSCS,Computer Science,1,45,Islamic Studies,Theory,Mr. Kaleem Abbas,ENG-1,English Dept,45
+Tuesday,04:30 - 06:00,BSCS-3A,BSCS,Computer Science,3,40,Linear Algebra,Theory,Ms. Nousheen Zafar,CS-10,CS Dept,40
+Tuesday,04:30 - 06:00,BSCS-4,BSCS,Computer Science,4,52,Web Technology,Theory,Mr. Muhammad Azeem,CS-1,CS Dept,70
+Tuesday,04:30 - 06:00,BSIT-3rd,BSIT,Information Technology,3,42,Professional Practices,Theory,Mr. Asad Shakoor,ENG-2,English Dept,45
+Tuesday,04:30 - 06:00,BSSE-7th,BSSE,Software Engineering,7,38,Computer Organization & Assembly Language,Theory,Ms. Sana Saeed,CS-11,CS Dept,40
+Tuesday,04:30 - 06:00,BSSE-8th,BSSE,Software Engineering,8,36,Professional Practices,Theory,Ms. Sehrish Maqbool,CS-12,CS Dept,40
+Wednesday,08:30 - 10:00,BSAI-1st,BSAI,Artificial Intelligence,1,55,Applied Physics,Theory,Dr. Tahira Ahmed,CS-2,CS Dept,70
+Wednesday,08:30 - 10:00,BSAI-2,BSAI,Artificial Intelligence,2,50,Fehm-e-Quran 1,Theory,Dr. Innayat Ullah,Old-DLD,Old DLD,50
+Wednesday,08:30 - 10:00,BSAI-3B,BSAI,Artificial Intelligence,3,40,Multivariable Calculus,Theory,Ms. Tayyeba Shahzadi,CS-5,CS Dept,40
+Wednesday,08:30 - 10:00,BSAI-4th,BSAI,Artificial Intelligence,4,45,Database Systems-Lab,Lab,Mr. Salman Shahid,ENG-1,English Dept,45
+Wednesday,08:30 - 10:00,BSCS-1A,BSCS,Computer Science,1,45,AICT-T,Theory,Ms. Kainat Amjad,ENG-3,English Dept,45
+Wednesday,08:30 - 10:00,BSCS-1B,BSCS,Computer Science,1,45,PF-T,Theory,Ms. Naila Nawaz,ENG-2,English Dept,45
+Wednesday,08:30 - 10:00,BSCS-2,BSCS,Computer Science,2,55,Discrete Structures,Theory,Mr. Rao Umer Farooq,CS-3,CS Dept,70
+Wednesday,08:30 - 10:00,BSCS-3A,BSCS,Computer Science,3,40,Data Structures-Lab,Lab,Mr. Asad Shakoor,CS-13,CS Dept,40
+Wednesday,08:30 - 10:00,BSCS-5A,BSCS,Computer Science,5,40,Automata Theory,Theory,Mr. Muhammad Sami Aqeel,CS-7,CS Dept,40
+Wednesday,08:30 - 10:00,BSCS-5B,BSCS,Computer Science,5,40,Automata Theory,Theory,Ms. Kalsoom Fatima,CS-14,CS Dept,40
+Wednesday,08:30 - 10:00,BSCS-6th,BSCS,Computer Science,6,44,Mobile Application Development,Theory,Mr. Ehtisham Hassan,ENG-8,English Dept,45
+Wednesday,08:30 - 10:00,BSCS-8th,BSCS,Computer Science,8,36,Economics for Computing,Theory,Mr. Hassan Raza,MS-1,MS Dept,40
+Wednesday,08:30 - 10:00,BSIT-1st,BSIT,Information Technology,1,54,AICT,Theory,Ms. Rabia Maqbool,CS-4,CS Dept,70
+Wednesday,08:30 - 10:00,BSIT-2nd,BSIT,Information Technology,2,45,Calculus & Analytical Geometry,Theory,Dr. Rabia,ENG-4,English Dept,45
+Wednesday,08:30 - 10:00,BSIT-5th,BSIT,Information Technology,5,40,System & Network Administration,Theory,Ms. Ambreen Ramay,CS-6,CS Dept,40
+Wednesday,08:30 - 10:00,BSIT-6th,BSIT,Information Technology,6,40,Artificial Intelligence-Lab,Lab,Ms. Noor Eman,CS-15,CS Dept,40
+Wednesday,08:30 - 10:00,BSIT-7th,BSIT,Information Technology,7,38,Computer Organization & Assembly Language-Lab,Lab,Ms. Sehar Elahi,CS-8,CS Dept,40
+Wednesday,08:30 - 10:00,BSIT-8th,BSIT,Information Technology,8,35,Professional Practices,Theory,Mr. Usama Shazore,MS-2,MS Dept,40
+Wednesday,08:30 - 10:00,BSSE-1st,BSSE,Software Engineering,1,56,Pre Math-1,Theory,Dr. Aqsa Nazir,CS-1,CS Dept,70
+Wednesday,08:30 - 10:00,BSSE-2nd,BSSE,Software Engineering,2,45,Object Oriented Programming,Theory,Mr. Hamid Nawaz,ENG-6,English Dept,45
+Wednesday,08:30 - 10:00,BSSE-3rd (A),BSSE,Software Engineering,3,40,Computer Networks,Theory,Ms. Hina Zafar,CS-11,CS Dept,40
+Wednesday,08:30 - 10:00,BSSE-3rd (B),BSSE,Software Engineering,3,40,Data Structures,Theory,Mr. Aized Amin Soofi,CS-16,CS Dept,40
+Wednesday,08:30 - 10:00,BSSE-4th,BSSE,Software Engineering,4,45,Operating System Lab,Lab,Ms. Faiza,ENG-5,English Dept,45
+Wednesday,08:30 - 10:00,BSSE-5th (A),BSSE,Software Engineering,5,40,Computer Networks-Lab,Lab,Ms. Saba Akram,CS-12,CS Dept,40
+Wednesday,08:30 - 10:00,BSSE-5th (B),BSSE,Software Engineering,5,40,Web Engineering-Lab,Lab,Mr. Ahsan Aftab,CS-10,CS Dept,40
+Wednesday,08:30 - 10:00,BSSE-6th,BSSE,Software Engineering,6,44,Probability & Statistics,Theory,Ms. Misbah Chaudhry,ENG-7,English Dept,45
+Wednesday,08:30 - 10:00,BSSE-8th,BSSE,Software Engineering,8,36,Chinese Foreign Language,Theory,Mr. Muhammad Arshad,CS-9,CS Dept,40
+Wednesday,10:00 - 11:30,BSAI-1st,BSAI,Artificial Intelligence,1,55,Discrete Structures,Theory,Dr. Muhammad Abdul Basit,CS-2,CS Dept,70
+Wednesday,10:00 - 11:30,BSAI-2,BSAI,Artificial Intelligence,2,50,DLD-Lab,Lab,Ms. Sana Saeed,Old-DLD,Old DLD,50
+Wednesday,10:00 - 11:30,BSAI-3B,BSAI,Artificial Intelligence,3,40,Digital Marketing,Theory,Ms. Sara Naeem,CS-15,CS Dept,40
+Wednesday,10:00 - 11:30,BSAI-4th,BSAI,Artificial Intelligence,4,45,Database Systems-T,Theory,Ms. Bushra Majeed,ENG-3,English Dept,45
+Wednesday,10:00 - 11:30,BSCS-1A,BSCS,Computer Science,1,45,AICT-Lab,Lab,Ms. Wajiha Saleem,ENG-5,English Dept,45
+Wednesday,10:00 - 11:30,BSCS-1B,BSCS,Computer Science,1,45,AICT-T,Theory,Ms. Ayesha Ayub,ENG-2,English Dept,45
+Wednesday,10:00 - 11:30,BSCS-2,BSCS,Computer Science,2,55,Ideology and Constitution of Pakistan,Theory,Dr. Muhammad Nawaz,CS-3,CS Dept,70
+Wednesday,10:00 - 11:30,BSCS-3A,BSCS,Computer Science,3,40,Linear Algebra,Theory,Ms. Nousheen Zafar,CS-13,CS Dept,40
+Wednesday,10:00 - 11:30,BSCS-5B,BSCS,Computer Science,5,40,Computer Architecture-Lab,Lab,Ms. Sajeela Bano,CS-6,CS Dept,40
+Wednesday,10:00 - 11:30,BSCS-6th,BSCS,Computer Science,6,44,Machine Learning-T,Theory,Ms. Saira Ishtiaq,ENG-8,English Dept,45
+Wednesday,10:00 - 11:30,BSIT-1st,BSIT,Information Technology,1,54,Programming Fundamentals,Theory,Ms. Sehrish Maqbool,CS-4,CS Dept,70
+Wednesday,10:00 - 11:30,BSIT-2nd,BSIT,Information Technology,2,45,Software Engineering,Theory,Mr. Subhan Arif,ENG-6,English Dept,45
+Wednesday,10:00 - 11:30,BSIT-5th,BSIT,Information Technology,5,40,Analysis of Algorithm,Theory,Dr. Muhammad Pervez Akhtar,CS-16,CS Dept,40
+Wednesday,10:00 - 11:30,BSIT-6th,BSIT,Information Technology,6,40,Technical & Business Writing,Theory,Ms. Aneela Zaheer,CS-5,CS Dept,40
+Wednesday,10:00 - 11:30,BSSE-1st,BSSE,Software Engineering,1,56,Islamic Studies,Theory,Mr. Kaleem Abbas,CS-1,CS Dept,70
+Wednesday,10:00 - 11:30,BSSE-2nd,BSSE,Software Engineering,2,45,Pre Math II,Theory,Dr. Aqsa Nazir,ENG-1,English Dept,45
+Wednesday,10:00 - 11:30,BSSE-3rd (A),BSSE,Software Engineering,3,40,Professional Practices,Theory,Mr. Naveed Anjum,CS-12,CS Dept,40
+Wednesday,10:00 - 11:30,BSSE-3rd (B),BSSE,Software Engineering,3,40,Software Requirement Engineering,Theory,Mr. Muhammad Umer Ghani,CS-14,CS Dept,40
+Wednesday,10:00 - 11:30,BSSE-4th,BSSE,Software Engineering,4,45,Software Design Architecture,Theory,Mr. Salman Khizer,ENG-4,English Dept,45
+Wednesday,10:00 - 11:30,BSSE-5th (A),BSSE,Software Engineering,5,40,Web Engineering Lab,Lab,Mr. Syead Ali Hamza,CS-10,CS Dept,40
+Wednesday,10:00 - 11:30,BSSE-5th (B),BSSE,Software Engineering,5,40,Human Computer Interaction & Computer Graphics,Theory,Mr. Muhammad Umar,CS-11,CS Dept,40
+Wednesday,10:00 - 11:30,BSSE-6th,BSSE,Software Engineering,6,44,Mobile Application Development-Lab,Lab,Mr. Zubair Afzal,ENG-7,English Dept,45
+Wednesday,11:30 - 01:00,BSAI-1st,BSAI,Artificial Intelligence,1,55,PF-Lab,Lab,Mr. Usama Shazore,CS-2,CS Dept,70
+Wednesday,11:30 - 01:00,BSAI-2,BSAI,Artificial Intelligence,2,50,Pakistan Studies,Theory,Dr. Muhammad Arslan Rauf,Old-DLD,Old DLD,50
+Wednesday,11:30 - 01:00,BSAI-3A,BSAI,Artificial Intelligence,3,40,Digital Marketing,Theory,Mr. Rao Umer Farooq,CS-13,CS Dept,40
+Wednesday,11:30 - 01:00,BSAI-4th,BSAI,Artificial Intelligence,4,45,Artificial Intelligence LAB,Lab,Ms. Noor Eman,ENG-3,English Dept,45
+Wednesday,11:30 - 01:00,BSAI-5th,BSAI,Artificial Intelligence,5,42,FYP Lab,Lab,Mr. Salman Shahid,ENG-8,English Dept,45
+Wednesday,11:30 - 01:00,BSCS-1A,BSCS,Computer Science,1,45,Applied Physics Lab,Lab,Dr. Tahira Ahmed,ENG-1,English Dept,45
+Wednesday,11:30 - 01:00,BSCS-2,BSCS,Computer Science,2,55,Expository Writing,Theory,Ms. Rubeela Alam,CS-3,CS Dept,70
+Wednesday,11:30 - 01:00,BSCS-3A,BSCS,Computer Science,3,40,Digital Marketing,Theory,Mr. Muhammad Azeem,CS-5,CS Dept,40
+Wednesday,11:30 - 01:00,BSCS-3B,BSCS,Computer Science,3,40,Database Systems-Lab,Lab,Ms. Rabia Maqbool,CS-14,CS Dept,40
+Wednesday,11:30 - 01:00,BSCS-5B,BSCS,Computer Science,5,40,Web Engineering,Theory,Mr. Ahsan Aftab,CS-12,CS Dept,40
+Wednesday,11:30 - 01:00,BSCS-6th,BSCS,Computer Science,6,44,Computer Networks-Lab,Lab,Ms. Naila Batool,ENG-7,English Dept,45
+Wednesday,11:30 - 01:00,BSCS-7th,BSCS,Computer Science,7,38,P&DC,Theory,Ms. Hina Zafar,CS-8,CS Dept,40
+Wednesday,11:30 - 01:00,BSCS-8th,BSCS,Computer Science,8,36,P&DC,Theory,Ms. Naila Nawaz,CS-9,CS Dept,40
+Wednesday,11:30 - 01:00,BSIT-1st,BSIT,Information Technology,1,54,Pre Math-1,Theory,Dr. Aqsa Nazir,CS-4,CS Dept,70
+Wednesday,11:30 - 01:00,BSIT-4th,BSIT,Information Technology,4,44,Operating System,Theory,Mr. Hamid Nawaz,ENG-5,English Dept,45
+Wednesday,11:30 - 01:00,BSIT-5th,BSIT,Information Technology,5,40,System & Network Administration-Lab,Lab,Ms. Ambreen Ramay,CS-16,CS Dept,40
+Wednesday,11:30 - 01:00,BSIT-6th,BSIT,Information Technology,6,40,Probability & Statistics,Theory,Ms. Misbah Chaudhry,CS-11,CS Dept,40
+Wednesday,11:30 - 01:00,BSSE-1st,BSSE,Software Engineering,1,56,Programming Fundamentals-Lab,Lab,Mr. H.M. Adnan Asghar,CS-1,CS Dept,70
+Wednesday,11:30 - 01:00,BSSE-2nd,BSSE,Software Engineering,2,45,Calculus & Analytical Geometry,Theory,Dr. Rabia,ENG-2,English Dept,45
+Wednesday,11:30 - 01:00,BSSE-3rd (A),BSSE,Software Engineering,3,40,Intro. to Psychology,Theory,Ms. Aneela Nazir,CS-6,CS Dept,40
+Wednesday,11:30 - 01:00,BSSE-3rd (B),BSSE,Software Engineering,3,40,Holy Quran,Theory,Dr. Innayat Ullah,CS-10,CS Dept,40
+Wednesday,11:30 - 01:00,BSSE-4th,BSSE,Software Engineering,4,45,Entrepreneurship,Theory,Ms. Saba Tanveer,ENG-4,English Dept,45
+Wednesday,11:30 - 01:00,BSSE-5th (A),BSSE,Software Engineering,5,40,Digital Logic Design,Theory,Ms. Kainat Amjad,CS-15,CS Dept,40
+Wednesday,11:30 - 01:00,BSSE-6th,BSSE,Software Engineering,6,44,Artificial Intelligence,Theory,Mr. Awais Shaukat,ENG-6,English Dept,45
+Wednesday,11:30 - 01:00,BSSE-7th,BSSE,Software Engineering,7,38,Software Project Management,Theory,Mr. Ehtisham Hassan,CS-7,CS Dept,40
+Wednesday,01:30 - 03:00,BSAI-1st,BSAI,Artificial Intelligence,1,55,Functional English,Theory,Ms. Maida Zafar,CS-2,CS Dept,70
+Wednesday,01:30 - 03:00,BSAI-3A,BSAI,Artificial Intelligence,3,40,Professional Practices,Theory,Mr. Naveed Anjum,CS-10,CS Dept,40
+Wednesday,01:30 - 03:00,BSAI-5th,BSAI,Artificial Intelligence,5,42,Machine Learning-T,Theory,Ms. Saira Ishtiaq,ENG-3,English Dept,45
+Wednesday,01:30 - 03:00,BSCS-3B,BSCS,Computer Science,3,40,Database Systems-T,Theory,Ms. Bushra Majeed,CS-12,CS Dept,40
+Wednesday,01:30 - 03:00,BSCS-4,BSCS,Computer Science,4,52,Web Technology-Lab,Lab,Mr. Syead Ali Hamza,CS-3,CS Dept,70
+Wednesday,01:30 - 03:00,BSCS-5A,BSCS,Computer Science,5,40,Multivariable Calculus,Theory,Dr. Muhammad Abdul Basit,CS-11,CS Dept,40
+Wednesday,01:30 - 03:00,BSCS-7th,BSCS,Computer Science,7,38,Compiler Construction Lab,Lab,Ms. Kalsoom Fatima,CS-14,CS Dept,40
+Wednesday,01:30 - 03:00,BSIT-2nd,BSIT,Information Technology,2,45,Ideology and Constitution of Pakistan,Theory,Dr. Muhammad Nawaz,ENG-1,English Dept,45
+Wednesday,01:30 - 03:00,BSIT-3rd,BSIT,Information Technology,3,42,Linear Algebra,Theory,Ms. Nousheen Zafar,ENG-4,English Dept,45
+Wednesday,01:30 - 03:00,BSIT-4th,BSIT,Information Technology,4,44,Software Requirement Engineering-Lab,Lab,Mr. Muhammad Umer Ghani,ENG-2,English Dept,45
+Wednesday,01:30 - 03:00,BSSE-1st,BSSE,Software Engineering,1,56,Functional English,Theory,Ms. Mahin Bhatti,CS-1,CS Dept,70
+Wednesday,01:30 - 03:00,BSSE-7th,BSSE,Software Engineering,7,38,Parallel and Distributed Computing-Lab,Lab,Ms. Faiza,CS-13,CS Dept,40
+Wednesday,01:30 - 03:00,BSSE-8th,BSSE,Software Engineering,8,36,Professional Practices,Theory,Ms. Sehrish Maqbool,CS-15,CS Dept,40
+Wednesday,03:00 - 04:30,BSAI-3B,BSAI,Artificial Intelligence,3,40,FQ II,Theory,Dr. Innayat Ullah,CS-10,CS Dept,40
+Wednesday,03:00 - 04:30,BSAI-5th,BSAI,Artificial Intelligence,5,42,Software Engineering,Theory,Mr. Subhan Arif,ENG-5,English Dept,45
+Wednesday,03:00 - 04:30,BSCS-1A,BSCS,Computer Science,1,45,Pre Math-I,Theory,Dr. Aqsa Nazir,ENG-1,English Dept,45
+Wednesday,03:00 - 04:30,BSCS-1B,BSCS,Computer Science,1,45,Applied Physics,Theory,Dr. Tahira Ahmed,ENG-2,English Dept,45
+Wednesday,03:00 - 04:30,BSCS-4,BSCS,Computer Science,4,52,COAL-Lab,Lab,Mr. Usman Rasheed,CS-1,CS Dept,70
+Wednesday,03:00 - 04:30,BSCS-5A,BSCS,Computer Science,5,40,Statistics and Probability,Theory,Ms. Misbah Chaudhry,CS-11,CS Dept,40
+Wednesday,03:00 - 04:30,BSIT-3rd,BSIT,Information Technology,3,42,Digital Logic Lab,Lab,Ms. Kainat Amjad,ENG-4,English Dept,45
+Wednesday,03:00 - 04:30,BSIT-4th,BSIT,Information Technology,4,44,Database Systems,Theory,Mr. Muhammad Azeem,ENG-3,English Dept,45
+Wednesday,03:00 - 04:30,BSIT-5th,BSIT,Information Technology,5,40,Information Security Lab,Lab,Mr. Rao Umer Farooq,CS-12,CS Dept,40
+Wednesday,03:00 - 04:30,BSIT-7th,BSIT,Information Technology,7,38,Final Year Project,Theory,Mr. Salman Shahid,CS-15,CS Dept,40
+Wednesday,03:00 - 04:30,BSSE-3rd (A),BSSE,Software Engineering,3,40,Data Structures,Theory,Mr. H.M. Adnan Asghar,CS-14,CS Dept,40
+Wednesday,03:00 - 04:30,BSSE-5th (B),BSSE,Software Engineering,5,40,Computer Networks-Lab,Lab,Ms. Naila Batool,CS-13,CS Dept,40
+Wednesday,03:00 - 04:30,BSSE-7th,BSSE,Software Engineering,7,38,Web Engineering,Theory,Mr. Ahsan Aftab,CS-16,CS Dept,40
+Wednesday,04:30 - 06:00,BSAI-3A,BSAI,Artificial Intelligence,3,40,Programming for AI,Theory,Ms. Saira Ishtiaq,CS-10,CS Dept,40
+Wednesday,04:30 - 06:00,BSCS-4,BSCS,Computer Science,4,52,COAL-T,Theory,Mr. Awais Shaukat,CS-1,CS Dept,70
+Wednesday,04:30 - 06:00,BSIT-3rd,BSIT,Information Technology,3,42,Data Structures-Lab,Lab,Mr. Syead Ali Hamza,ENG-1,English Dept,45
+Wednesday,04:30 - 06:00,BSIT-7th,BSIT,Information Technology,7,38,Software Project Management,Theory,Mr. Ehtisham Hassan,CS-11,CS Dept,40
+Wednesday,04:30 - 06:00,BSSE-7th,BSSE,Software Engineering,7,38,Software Testing,Theory,Mr. Naveed Anjum,CS-12,CS Dept,40
+Thursday,08:30 - 10:00,BSAI-1st,BSAI,Artificial Intelligence,1,55,PF-T,Theory,Ms. Naila Nawaz,CS-3,CS Dept,70
+Thursday,08:30 - 10:00,BSAI-2,BSAI,Artificial Intelligence,2,50,Calculus and Analytical Geometry,Theory,Dr. Rabia,Old-DLD,Old DLD,50
+Thursday,08:30 - 10:00,BSAI-3A,BSAI,Artificial Intelligence,3,40,Digital Marketing,Theory,Mr. Rao Umer Farooq,CS-14,CS Dept,40
+Thursday,08:30 - 10:00,BSAI-3B,BSAI,Artificial Intelligence,3,40,Professional Practices,Theory,Ms. Sehrish Maqbool,CS-7,CS Dept,40
+Thursday,08:30 - 10:00,BSAI-4th,BSAI,Artificial Intelligence,4,45,Advance Statistics-Lab,Lab,Ms. Misbah Chaudhry,ENG-1,English Dept,45
+Thursday,08:30 - 10:00,BSCS-1A,BSCS,Computer Science,1,45,PF-Lab,Lab,Mr. H.M. Adnan Asghar,ENG-3,English Dept,45
+Thursday,08:30 - 10:00,BSCS-1B,BSCS,Computer Science,1,45,AICT-Lab,Lab,Ms. Faiza,ENG-2,English Dept,45
+Thursday,08:30 - 10:00,BSCS-2,BSCS,Computer Science,2,55,Pre Math-II,Theory,Dr. Aqsa Nazir,CS-2,CS Dept,70
+Thursday,08:30 - 10:00,BSCS-3A,BSCS,Computer Science,3,40,Digital Marketing,Theory,Mr. Muhammad Azeem,CS-8,CS Dept,40
+Thursday,08:30 - 10:00,BSCS-3B,BSCS,Computer Science,3,40,Fehm-e-Quran 1,Theory,Dr. Innayat Ullah,CS-10,CS Dept,40
+Thursday,08:30 - 10:00,BSCS-5A,BSCS,Computer Science,5,40,Web Engineering-Lab,Lab,Mr. Ahsan Aftab,CS-12,CS Dept,40
+Thursday,08:30 - 10:00,BSCS-6th,BSCS,Computer Science,6,44,Mobile Application Development,Theory,Mr. Ehtisham Hassan,ENG-8,English Dept,45
+Thursday,08:30 - 10:00,BSCS-7th,BSCS,Computer Science,7,38,HCI & CG-Lab,Lab,Ms. Noor Eman,CS-9,CS Dept,40
+Thursday,08:30 - 10:00,BSCS-8th,BSCS,Computer Science,8,36,Mobile Application Development,Theory,Mr. Zubair Afzal,MS-1,MS Dept,40
+Thursday,08:30 - 10:00,BSIT-1st,BSIT,Information Technology,1,54,AICT-Lab,Lab,Ms. Sehar Elahi,CS-4,CS Dept,70
+Thursday,08:30 - 10:00,BSIT-2nd,BSIT,Information Technology,2,45,Expository Writing,Theory,Ms. Mahin Bhatti,ENG-6,English Dept,45
+Thursday,08:30 - 10:00,BSIT-5th,BSIT,Information Technology,5,40,Database Administration & Management-Lab,Lab,Mr. Asad Shakoor,CS-16,CS Dept,40
+Thursday,08:30 - 10:00,BSIT-6th,BSIT,Information Technology,6,40,IT Infrastructure,Theory,Ms. Ambreen Ramay,CS-5,CS Dept,40
+Thursday,08:30 - 10:00,BSIT-8th,BSIT,Information Technology,8,35,Fundamentals of DevOps,Theory,Dr. Naeem Raza,MS-2,MS Dept,40
+Thursday,08:30 - 10:00,BSSE-1st,BSSE,Software Engineering,1,56,Physics Lab / Applied Phy/DLD Lab,Lab,Dr. Tahira Ahmed,CS-1,CS Dept,70
+Thursday,08:30 - 10:00,BSSE-2nd,BSSE,Software Engineering,2,45,Object Oriented Programming-Lab,Lab,Mr. Hamid Nawaz,ENG-4,English Dept,45
+Thursday,08:30 - 10:00,BSSE-3rd (A),BSSE,Software Engineering,3,40,Computer Networks-Lab,Lab,Ms. Saba Akram,CS-15,CS Dept,40
+Thursday,08:30 - 10:00,BSSE-3rd (B),BSSE,Software Engineering,3,40,Data Structures,Theory,Mr. Aized Amin Soofi,CS-6,CS Dept,40
+Thursday,08:30 - 10:00,BSSE-4th,BSSE,Software Engineering,4,45,Digital Logic Design,Theory,Ms. Sana Saeed,ENG-5,English Dept,45
+Thursday,08:30 - 10:00,BSSE-5th (A),BSSE,Software Engineering,5,40,Computer Networks,Theory,Ms. Hina Zafar,CS-11,CS Dept,40
+Thursday,08:30 - 10:00,BSSE-5th (B),BSSE,Software Engineering,5,40,Digital Logic Design,Theory,Ms. Kalsoom Fatima,CS-13,CS Dept,40
+Thursday,08:30 - 10:00,BSSE-6th,BSSE,Software Engineering,6,44,FYP Lab,Lab,Mr. Salman Shahid,ENG-7,English Dept,45
+Thursday,10:00 - 11:30,BSAI-1st,BSAI,Artificial Intelligence,1,55,Islamic Studies,Theory,Mr. Kaleem Abbas,CS-2,CS Dept,70
+Thursday,10:00 - 11:30,BSAI-2,BSAI,Artificial Intelligence,2,50,Civics and Comm. Engt.,Theory,Ms. Tayyeba Shahzadi,Old-DLD,Old DLD,50
+Thursday,10:00 - 11:30,BSAI-3A,BSAI,Artificial Intelligence,3,40,Multivariable Calculus,Theory,Dr. Muhammad Abdul Basit,CS-10,CS Dept,40
+Thursday,10:00 - 11:30,BSAI-4th,BSAI,Artificial Intelligence,4,45,Artificial Intelligence-T,Theory,Mr. Usama Shazore,ENG-2,English Dept,45
+Thursday,10:00 - 11:30,BSCS-1A,BSCS,Computer Science,1,45,Functional English,Theory,Ms. Maida Zafar,ENG-4,English Dept,45
+Thursday,10:00 - 11:30,BSCS-1B,BSCS,Computer Science,1,45,Applied Physics Lab,Lab,Dr. Tahira Ahmed,ENG-1,English Dept,45
+Thursday,10:00 - 11:30,BSCS-2,BSCS,Computer Science,2,55,OOP-T,Theory,Ms. Sara Naeem,CS-3,CS Dept,70
+Thursday,10:00 - 11:30,BSCS-3B,BSCS,Computer Science,3,40,Data Structures-Lab,Lab,Mr. Syead Ali Hamza,CS-13,CS Dept,40
+Thursday,10:00 - 11:30,BSCS-5A,BSCS,Computer Science,5,40,Computer Architecture,Theory,Ms. Sajeela Bano,CS-16,CS Dept,40
+Thursday,10:00 - 11:30,BSCS-6th,BSCS,Computer Science,6,44,Machine Learning-Lab,Lab,Ms. Saira Ishtiaq,ENG-5,English Dept,45
+Thursday,10:00 - 11:30,BSIT-1st,BSIT,Information Technology,1,54,Pakistan Studies,Theory,Dr. Muhammad Arslan Rauf,CS-4,CS Dept,70
+Thursday,10:00 - 11:30,BSIT-3rd,BSIT,Information Technology,3,42,Holy Quran,Theory,Dr. Innayat Ullah,ENG-8,English Dept,45
+Thursday,10:00 - 11:30,BSIT-4th,BSIT,Information Technology,4,44,Multivariable Calculus,Theory,Ms. Nousheen Zafar,ENG-6,English Dept,45
+Thursday,10:00 - 11:30,BSIT-6th,BSIT,Information Technology,6,40,Web Technologies,Theory,Ms. Naila Batool,CS-14,CS Dept,40
+Thursday,10:00 - 11:30,BSSE-1st,BSSE,Software Engineering,1,56,Pakistan Studies,Theory,Dr. Muhammad Nawaz,CS-1,CS Dept,70
+Thursday,10:00 - 11:30,BSSE-3rd (A),BSSE,Software Engineering,3,40,Professional Practices,Theory,Mr. Naveed Anjum,CS-11,CS Dept,40
+Thursday,10:00 - 11:30,BSSE-3rd (B),BSSE,Software Engineering,3,40,Intro. to Psychology,Theory,Ms. Aneela Nazir,CS-15,CS Dept,40
+Thursday,10:00 - 11:30,BSSE-4th,BSSE,Software Engineering,4,45,Software Design Architecture,Theory,Mr. Salman Khizer,ENG-3,English Dept,45
+Thursday,10:00 - 11:30,BSSE-5th (A),BSSE,Software Engineering,5,40,Software Construction & Devel. Lab,Lab,Ms. Rabia Maqbool,CS-12,CS Dept,40
+Thursday,10:00 - 11:30,BSSE-6th,BSSE,Software Engineering,6,44,Software Quality Engineering-Lab,Lab,Mr. Muhammad Umar,ENG-7,English Dept,45
+Thursday,11:30 - 01:00,BSAI-1st,BSAI,Artificial Intelligence,1,55,Applied Physics Lab,Lab,Dr. Tahira Ahmed,CS-2,CS Dept,70
+Thursday,11:30 - 01:00,BSAI-2,BSAI,Artificial Intelligence,2,50,Pre Math-II,Theory,Dr. Aqsa Nazir,Old-DLD,Old DLD,50
+Thursday,11:30 - 01:00,BSAI-3B,BSAI,Artificial Intelligence,3,40,Statistics and Probability,Theory,Ms. Misbah Chaudhry,CS-11,CS Dept,40
+Thursday,11:30 - 01:00,BSAI-4th,BSAI,Artificial Intelligence,4,45,Analysis of Algorithm,Theory,Dr. Muhammad Pervez Akhtar,ENG-4,English Dept,45
+Thursday,11:30 - 01:00,BSAI-5th,BSAI,Artificial Intelligence,5,42,ANN & DL-T,Theory,Ms. Naila Nawaz,ENG-8,English Dept,45
+Thursday,11:30 - 01:00,BSCS-1B,BSCS,Computer Science,1,45,Functional English,Theory,Ms. Rubeela Alam,ENG-2,English Dept,45
+Thursday,11:30 - 01:00,BSCS-2,BSCS,Computer Science,2,55,Civics and Comm. Engt.,Theory,Ms. Fatima Nisar,CS-3,CS Dept,70
+Thursday,11:30 - 01:00,BSCS-3A,BSCS,Computer Science,3,40,DLD-Lab,Lab,Ms. Sehar Elahi,CS-15,CS Dept,40
+Thursday,11:30 - 01:00,BSCS-3B,BSCS,Computer Science,3,40,DLD-Lab,Lab,Ms. Noor Eman,CS-16,CS Dept,40
+Thursday,11:30 - 01:00,BSCS-4,BSCS,Computer Science,4,52,Professional Practices,Theory,Mr. Asad Shakoor,CS-4,CS Dept,70
+Thursday,11:30 - 01:00,BSCS-5B,BSCS,Computer Science,5,40,Operating System-Lab,Lab,Ms. Faiza,CS-14,CS Dept,40
+Thursday,11:30 - 01:00,BSCS-6th,BSCS,Computer Science,6,44,Advanced DBMS,Theory,Ms. Bushra Majeed,ENG-5,English Dept,45
+Thursday,11:30 - 01:00,BSCS-7th,BSCS,Computer Science,7,38,Compiler Construction,Theory,Ms. Kalsoom Fatima,CS-8,CS Dept,40
+Thursday,11:30 - 01:00,BSIT-2nd,BSIT,Information Technology,2,45,Calculus & Analytical Geometry,Theory,Dr. Rabia,ENG-1,English Dept,45
+Thursday,11:30 - 01:00,BSIT-4th,BSIT,Information Technology,4,44,Software Requirement Engineering,Theory,Mr. Muhammad Umer Ghani,ENG-6,English Dept,45
+Thursday,11:30 - 01:00,BSIT-5th,BSIT,Information Technology,5,40,Information Security,Theory,Mr. Rao Umer Farooq,CS-13,CS Dept,40
+Thursday,11:30 - 01:00,BSIT-6th,BSIT,Information Technology,6,40,FYP Lab,Lab,Mr. Salman Shahid,CS-10,CS Dept,40
+Thursday,11:30 - 01:00,BSIT-7th,BSIT,Information Technology,7,38,Virtual System Services Lab,Lab,Ms. Ambreen Ramay,CS-7,CS Dept,40
+Thursday,11:30 - 01:00,BSSE-1st,BSSE,Software Engineering,1,56,Programming Fundamentals,Theory,Mr. Muhammad Sami Aqeel,CS-1,CS Dept,70
+Thursday,11:30 - 01:00,BSSE-3rd (A),BSSE,Software Engineering,3,40,Data Structures,Theory,Mr. H.M. Adnan Asghar,CS-5,CS Dept,40
+Thursday,11:30 - 01:00,BSSE-4th,BSSE,Software Engineering,4,45,Operating System,Theory,Ms. Ayesha Ayub,ENG-3,English Dept,45
+Thursday,11:30 - 01:00,BSSE-5th (B),BSSE,Software Engineering,5,40,Computer Networks,Theory,Ms. Hina Zafar,CS-12,CS Dept,40
+Thursday,11:30 - 01:00,BSSE-6th,BSSE,Software Engineering,6,44,Technical & Business Writing,Theory,Ms. Tehmina Tahi,ENG-7,English Dept,45
+Thursday,11:30 - 01:00,BSSE-7th,BSSE,Software Engineering,7,38,Web Engineering,Theory,Mr. Ahsan Aftab,CS-6,CS Dept,40
+Thursday,01:30 - 03:00,BSAI-2,BSAI,Artificial Intelligence,2,50,Expository Writing,Theory,Ms. Mahin Bhatti,Old-DLD,Old DLD,50
+Thursday,01:30 - 03:00,BSAI-3A,BSAI,Artificial Intelligence,3,40,FQ II,Theory,Dr. Innayat Ullah,CS-10,CS Dept,40
+Thursday,01:30 - 03:00,BSAI-3B,BSAI,Artificial Intelligence,3,40,Programming for AI,Theory,Ms. Saira Ishtiaq,CS-11,CS Dept,40
+Thursday,01:30 - 03:00,BSAI-5th,BSAI,Artificial Intelligence,5,42,COAL-Lab,Lab,Mr. Usman Rasheed,ENG-7,English Dept,45
+Thursday,01:30 - 03:00,BSCS-1A,BSCS,Computer Science,1,45,Islamic Studies,Theory,Mr. Kaleem Abbas,ENG-1,English Dept,45
+Thursday,01:30 - 03:00,BSCS-1B,BSCS,Computer Science,1,45,Pakistan Studies,Theory,Dr. Muhammad Arslan Rauf,ENG-2,English Dept,45
+Thursday,01:30 - 03:00,BSCS-4,BSCS,Computer Science,4,52,Advanced Programming (VP)-Lab,Lab,Mr. Zubair Afzal,CS-1,CS Dept,70
+Thursday,01:30 - 03:00,BSCS-5B,BSCS,Computer Science,5,40,Multivariable Calculus,Theory,Dr. Muhammad Abdul Basit,CS-15,CS Dept,40
+Thursday,01:30 - 03:00,BSIT-3rd,BSIT,Information Technology,3,42,Computer Networks,Theory,Ms. Saba Akram,ENG-6,English Dept,45
+Thursday,01:30 - 03:00,BSIT-4th,BSIT,Information Technology,4,44,Entrepreneurship,Theory,Ms. Saba Tanveer,ENG-5,English Dept,45
+Thursday,01:30 - 03:00,BSIT-5th,BSIT,Information Technology,5,40,Digital Marketing,Theory,Ms. Sara Naeem,CS-16,CS Dept,40
+Thursday,01:30 - 03:00,BSSE-2nd,BSSE,Software Engineering,2,45,Ideology and Constitution of Pakistan,Theory,Dr. Muhammad Nawaz,ENG-3,English Dept,45
+Thursday,01:30 - 03:00,BSSE-3rd (B),BSSE,Software Engineering,3,40,Linear Algebra,Theory,Ms. Nousheen Zafar,CS-12,CS Dept,40
+Thursday,01:30 - 03:00,BSSE-5th (A),BSSE,Software Engineering,5,40,HCI & CG Lab,Lab,Mr. Muhammad Umar,CS-13,CS Dept,40
+Thursday,01:30 - 03:00,BSSE-5th (B),BSSE,Software Engineering,5,40,Software Construction & Devel. Lab,Lab,Ms. Rabia Maqbool,CS-14,CS Dept,40
+Thursday,01:30 - 03:00,BSSE-6th,BSSE,Software Engineering,6,44,Visual Programming,Theory,Mr. Usama Shazore,ENG-4,English Dept,45
+Thursday,01:30 - 03:00,BSSE-7th,BSSE,Software Engineering,7,38,Software Project Management-Lab,Lab,Mr. Ehtisham Hassan,CS-5,CS Dept,40
+Thursday,03:00 - 04:30,BSAI-5th,BSAI,Artificial Intelligence,5,42,Accounting Fundamentals,Theory,Mr. Muhammad Mounas Samim,ENG-4,English Dept,45
+Thursday,03:00 - 04:30,BSCS-4,BSCS,Computer Science,4,52,Web Technology,Theory,Mr. Muhammad Azeem,CS-2,CS Dept,70
+Thursday,03:00 - 04:30,BSCS-5A,BSCS,Computer Science,5,40,Automata Theory,Theory,Mr. Muhammad Sami Aqeel,CS-12,CS Dept,40
+Thursday,03:00 - 04:30,BSCS-5B,BSCS,Computer Science,5,40,Statistics and Probability,Theory,Ms. Misbah Chaudhry,CS-10,CS Dept,40
+Thursday,03:00 - 04:30,BSIT-1st,BSIT,Information Technology,1,54,Applied Phy/DLD Lab,Lab,Dr. Tahira Ahmed,CS-1,CS Dept,70
+Thursday,03:00 - 04:30,BSIT-2nd,BSIT,Information Technology,2,45,Pre Math II,Theory,Dr. Aqsa Nazir,ENG-1,English Dept,45
+Thursday,03:00 - 04:30,BSIT-3rd,BSIT,Information Technology,3,42,Computer Networks-Lab,Lab,Ms. Naila Batool,ENG-3,English Dept,45
+Thursday,03:00 - 04:30,BSIT-7th,BSIT,Information Technology,7,38,Parallel and Distributed Computing,Theory,Ms. Naila Nawaz,CS-13,CS Dept,40
+Thursday,03:00 - 04:30,BSIT-8th,BSIT,Information Technology,8,35,Final Year Project,Theory,Mr. Salman Shahid,CS-16,CS Dept,40
+Thursday,03:00 - 04:30,BSSE-2nd,BSSE,Software Engineering,2,45,Expository Writing,Theory,Ms. Rubeela Alam,ENG-2,English Dept,45
+Thursday,03:00 - 04:30,BSSE-3rd (B),BSSE,Software Engineering,3,40,Software Requirement Engineering-Lab,Lab,Mr. Muhammad Umer Ghani,CS-11,CS Dept,40
+Thursday,03:00 - 04:30,BSSE-7th,BSSE,Software Engineering,7,38,Computer Organization & Assembly Language,Theory,Ms. Sana Saeed,CS-14,CS Dept,40
+Thursday,03:00 - 04:30,BSSE-8th,BSSE,Software Engineering,8,36,Game Application Development-Lab,Lab,Mr. Ahsan Aftab,CS-15,CS Dept,40
+Thursday,04:30 - 06:00,BSAI-5th,BSAI,Artificial Intelligence,5,42,KR & R-T,Theory,Mr. Zubair Afzal,ENG-1,English Dept,45
+Thursday,04:30 - 06:00,BSCS-3A,BSCS,Computer Science,3,40,Fehm-e-Quran 1,Theory,Dr. Innayat Ullah,CS-10,CS Dept,40
+Thursday,04:30 - 06:00,BSCS-4,BSCS,Computer Science,4,52,Artificial Intelligence-T,Theory,Mr. Awais Shaukat,CS-1,CS Dept,70
+Thursday,04:30 - 06:00,BSIT-7th,BSIT,Information Technology,7,38,Software Project Management-Lab,Lab,Mr. Ehtisham Hassan,CS-11,CS Dept,40
+Friday,08:30 - 10:00,BSAI-1st,BSAI,Artificial Intelligence,1,55,Pre Math-I,Theory,Dr. Aqsa Nazir,CS-2,CS Dept,70
+Friday,08:30 - 10:00,BSAI-2,BSAI,Artificial Intelligence,2,50,DLD-T,Theory,Ms. Kalsoom Fatima,Old-DLD,Old DLD,50
+Friday,08:30 - 10:00,BSAI-3A,BSAI,Artificial Intelligence,3,40,Programming for AI-Lab,Lab,Ms. Saira Ishtiaq,CS-13,CS Dept,40
+Friday,08:30 - 10:00,BSAI-3B,BSAI,Artificial Intelligence,3,40,Multivariable Calculus,Theory,Ms. Tayyeba Shahzadi,CS-9,CS Dept,40
+Friday,08:30 - 10:00,BSAI-4th,BSAI,Artificial Intelligence,4,45,Linear Algebra,Theory,Ms. Nousheen Zafar,ENG-2,English Dept,45
+Friday,08:30 - 10:00,BSCS-1A,BSCS,Computer Science,1,45,PF-T,Theory,Mr. Muhammad Sami Aqeel,ENG-5,English Dept,45
+Friday,08:30 - 10:00,BSCS-1B,BSCS,Computer Science,1,45,PF-T,Theory,Ms. Naila Nawaz,ENG-1,English Dept,45
+Friday,08:30 - 10:00,BSCS-2,BSCS,Computer Science,2,55,Discrete Structures,Theory,Mr. Rao Umer Farooq,CS-3,CS Dept,70
+Friday,08:30 - 10:00,BSCS-3A,BSCS,Computer Science,3,40,Database Systems-Lab,Lab,Ms. Rabia Maqbool,CS-15,CS Dept,40
+Friday,08:30 - 10:00,BSCS-3B,BSCS,Computer Science,3,40,Fehm-e-Quran 1,Theory,Dr. Innayat Ullah,CS-10,CS Dept,40
+Friday,08:30 - 10:00,BSCS-5A,BSCS,Computer Science,5,40,Operating System-Lab,Lab,Ms. Faiza,CS-16,CS Dept,40
+Friday,08:30 - 10:00,BSCS-5B,BSCS,Computer Science,5,40,Web Engineering,Theory,Mr. Ahsan Aftab,CS-12,CS Dept,40
+Friday,08:30 - 10:00,BSCS-7th,BSCS,Computer Science,7,38,SW Testing & QA-Lab,Lab,Mr. Naveed Anjum,MS-2,MS Dept,40
+Friday,08:30 - 10:00,BSCS-8th,BSCS,Computer Science,8,36,Mobile Application Development-Lab,Lab,Mr. Zubair Afzal,MS-4,MS Dept,40
+Friday,08:30 - 10:00,BSIT-1st,BSIT,Information Technology,1,54,Islamic Studies,Theory,Mr. Kaleem Abbas,CS-4,CS Dept,70
+Friday,08:30 - 10:00,BSIT-2nd,BSIT,Information Technology,2,45,Object Oriented Programming-Lab,Lab,Ms. Sehar Elahi,ENG-3,English Dept,45
+Friday,08:30 - 10:00,BSIT-4th,BSIT,Information Technology,4,44,FYP Lab,Lab,Mr. Salman Shahid,ENG-7,English Dept,45
+Friday,08:30 - 10:00,BSIT-5th,BSIT,Information Technology,5,40,Database Administration & Management,Theory,Mr. Asad Shakoor,CS-5,CS Dept,40
+Friday,08:30 - 10:00,BSIT-6th,BSIT,Information Technology,6,40,IT Infrastructure-Lab,Lab,Ms. Ambreen Ramay,CS-6,CS Dept,40
+Friday,08:30 - 10:00,BSIT-7th,BSIT,Information Technology,7,38,Internet of Things,Theory,Dr. Naeem Raza,MS-3,MS Dept,40
+Friday,08:30 - 10:00,BSIT-8th,BSIT,Information Technology,8,35,Professional Practices,Theory,Mr. Usama Shazore,MS-5,MS Dept,40
+Friday,08:30 - 10:00,BSSE-1st,BSSE,Software Engineering,1,56,Applied Physics,Theory,Dr. Tahira Ahmed,CS-1,CS Dept,70
+Friday,08:30 - 10:00,BSSE-2nd,BSSE,Software Engineering,2,45,Software Engineering,Theory,Mr. Salman Khizer,ENG-6,English Dept,45
+Friday,08:30 - 10:00,BSSE-3rd (A),BSSE,Software Engineering,3,40,Computer Networks,Theory,Ms. Hina Zafar,CS-11,CS Dept,40
+Friday,08:30 - 10:00,BSSE-3rd (B),BSSE,Software Engineering,3,40,Data Structures-Lab,Lab,Mr. Syead Ali Hamza,CS-14,CS Dept,40
+Friday,08:30 - 10:00,BSSE-4th,BSSE,Software Engineering,4,45,Digital Logic Lab,Lab,Ms. Noor Eman,ENG-4,English Dept,45
+Friday,08:30 - 10:00,BSSE-5th (A),BSSE,Software Engineering,5,40,Digital Logic Design,Theory,Ms. Kainat Amjad,CS-7,CS Dept,40
+Friday,08:30 - 10:00,BSSE-5th (B),BSSE,Software Engineering,5,40,Analysis of Algorithm,Theory,Mr. Usman Rasheed,CS-8,CS Dept,40
+Friday,08:30 - 10:00,BSSE-6th,BSSE,Software Engineering,6,44,Probability & Statistics,Theory,Ms. Misbah Chaudhry,ENG-8,English Dept,45
+Friday,08:30 - 10:00,BSSE-7th,BSSE,Software Engineering,7,38,Software Testing-Lab,Lab,Ms. Saba Akram,MS-1,MS Dept,40
+Friday,10:00 - 11:30,BSAI-1st,BSAI,Artificial Intelligence,1,55,Discrete Structures,Theory,Dr. Muhammad Abdul Basit,CS-2,CS Dept,70
+Friday,10:00 - 11:30,BSAI-2,BSAI,Artificial Intelligence,2,50,OOP-T,Theory,Mr. Hamid Nawaz,Old-DLD,Old DLD,50
+Friday,10:00 - 11:30,BSAI-3A,BSAI,Artificial Intelligence,3,40,Data Structures-T,Theory,Mr. Aized Amin Soofi,CS-11,CS Dept,40
+Friday,10:00 - 11:30,BSAI-4th,BSAI,Artificial Intelligence,4,45,Database Systems-T,Theory,Ms. Bushra Majeed,ENG-2,English Dept,45
+Friday,10:00 - 11:30,BSCS-2,BSCS,Computer Science,2,55,Calculus and Analytical Geometry,Theory,Dr. Rabia,CS-3,CS Dept,70
+Friday,10:00 - 11:30,BSCS-3A,BSCS,Computer Science,3,40,DLD-T,Theory,Ms. Sana Saeed,CS-12,CS Dept,40
+Friday,10:00 - 11:30,BSCS-4,BSCS,Computer Science,4,52,Artificial Intelligence-T,Theory,Mr. Awais Shaukat,CS-4,CS Dept,70
+Friday,10:00 - 11:30,BSCS-5A,BSCS,Computer Science,5,40,Computer Architecture,Theory,Ms. Sajeela Bano,CS-15,CS Dept,40
+Friday,10:00 - 11:30,BSCS-6th,BSCS,Computer Science,6,44,Mobile Application Development-Lab,Lab,Mr. Ehtisham Hassan,ENG-5,English Dept,45
+Friday,10:00 - 11:30,BSIT-2nd,BSIT,Information Technology,2,45,Object Oriented Programming,Theory,Ms. Sara Naeem,ENG-3,English Dept,45
+Friday,10:00 - 11:30,BSIT-3rd,BSIT,Information Technology,3,42,Holy Quran,Theory,Dr. Innayat Ullah,ENG-8,English Dept,45
+Friday,10:00 - 11:30,BSIT-4th,BSIT,Information Technology,4,44,Software Requirement Engineering,Theory,Mr. Muhammad Umer Ghani,ENG-7,English Dept,45
+Friday,10:00 - 11:30,BSIT-6th,BSIT,Information Technology,6,40,Technical & Business Writing,Theory,Ms. Aneela Zaheer,CS-14,CS Dept,40
+Friday,10:00 - 11:30,BSIT-8th,BSIT,Information Technology,8,35,Chinese Foreign Language,Theory,Mr. Muhammad Arshad,CS-16,CS Dept,40
+Friday,10:00 - 11:30,BSSE-1st,BSSE,Software Engineering,1,56,Pakistan Studies,Theory,Dr. Muhammad Nawaz,CS-1,CS Dept,70
+Friday,10:00 - 11:30,BSSE-2nd,BSSE,Software Engineering,2,45,Pre Math II,Theory,Dr. Aqsa Nazir,ENG-1,English Dept,45
+Friday,10:00 - 11:30,BSSE-3rd (A),BSSE,Software Engineering,3,40,Intro. to Psychology,Theory,Ms. Aneela Nazir,CS-13,CS Dept,40
+Friday,10:00 - 11:30,BSSE-3rd (B),BSSE,Software Engineering,3,40,Professional Practices,Theory,Ms. Sehrish Maqbool,CS-10,CS Dept,40
+Friday,10:00 - 11:30,BSSE-4th,BSSE,Software Engineering,4,45,Entrepreneurship,Theory,Ms. Saba Tanveer,ENG-4,English Dept,45
+Friday,10:00 - 11:30,BSSE-6th,BSSE,Software Engineering,6,44,Software Quality Engineering,Theory,Mr. Muhammad Umar,ENG-6,English Dept,45
+Friday,11:30 - 01:00,BSAI-1st,BSAI,Artificial Intelligence,1,55,AICT-T,Theory,Ms. Ayesha Ayub,CS-2,CS Dept,70
+Friday,11:30 - 01:00,BSAI-2,BSAI,Artificial Intelligence,2,50,Civics and Comm. Engt.,Theory,Ms. Tayyeba Shahzadi,Old-DLD,Old DLD,50
+Friday,11:30 - 01:00,BSAI-3B,BSAI,Artificial Intelligence,3,40,Statistics and Probability,Theory,Ms. Misbah Chaudhry,CS-10,CS Dept,40
+Friday,11:30 - 01:00,BSAI-4th,BSAI,Artificial Intelligence,4,45,Analysis of Algorithm,Theory,Dr. Muhammad Pervez Akhtar,ENG-2,English Dept,45
+Friday,11:30 - 01:00,BSAI-5th,BSAI,Artificial Intelligence,5,42,ANN & DL-T,Theory,Ms. Naila Nawaz,ENG-6,English Dept,45
+Friday,11:30 - 01:00,BSCS-1A,BSCS,Computer Science,1,45,Applied Physics,Theory,Dr. Tahira Ahmed,ENG-1,English Dept,45
+Friday,11:30 - 01:00,BSCS-2,BSCS,Computer Science,2,55,Expository Writing,Theory,Ms. Rubeela Alam,CS-3,CS Dept,70
+Friday,11:30 - 01:00,BSCS-3A,BSCS,Computer Science,3,40,Database Systems-T,Theory,Mr. Salman Khizer,CS-15,CS Dept,40
+Friday,11:30 - 01:00,BSCS-3B,BSCS,Computer Science,3,40,DLD-T,Theory,Ms. Kainat Amjad,CS-16,CS Dept,40
+Friday,11:30 - 01:00,BSCS-5B,BSCS,Computer Science,5,40,Automata Theory,Theory,Ms. Kalsoom Fatima,CS-12,CS Dept,40
+Friday,11:30 - 01:00,BSCS-6th,BSCS,Computer Science,6,44,Analysis of Algorithm,Theory,Mr. Naveed Anjum,ENG-3,English Dept,45
+Friday,11:30 - 01:00,BSCS-7th,BSCS,Computer Science,7,38,SW Testing & QA-T,Theory,Ms. Saba Akram,CS-7,CS Dept,40
+Friday,11:30 - 01:00,BSIT-1st,BSIT,Information Technology,1,54,Pre Math-1,Theory,Dr. Aqsa Nazir,CS-4,CS Dept,70
+Friday,11:30 - 01:00,BSIT-3rd,BSIT,Information Technology,3,42,Linear Algebra,Theory,Ms. Nousheen Zafar,ENG-7,English Dept,45
+Friday,11:30 - 01:00,BSIT-4th,BSIT,Information Technology,4,44,Database Systems,Theory,Mr. Muhammad Azeem,ENG-5,English Dept,45
+Friday,11:30 - 01:00,BSIT-7th,BSIT,Information Technology,7,38,Parallel and Distributed Computing-Lab,Lab,Ms. Faiza,CS-6,CS Dept,40
+Friday,11:30 - 01:00,BSSE-1st,BSSE,Software Engineering,1,56,Programming Fundamentals,Theory,Mr. Muhammad Sami Aqeel,CS-1,CS Dept,70
+Friday,11:30 - 01:00,BSSE-3rd (B),BSSE,Software Engineering,3,40,Computer Networks-Lab,Lab,Ms. Naila Batool,CS-14,CS Dept,40
+Friday,11:30 - 01:00,BSSE-5th (A),BSSE,Software Engineering,5,40,Computer Networks,Theory,Ms. Hina Zafar,CS-11,CS Dept,40
+Friday,11:30 - 01:00,BSSE-5th (B),BSSE,Software Engineering,5,40,Digital Logic Lab,Lab,Ms. Sehar Elahi,CS-13,CS Dept,40
+Friday,11:30 - 01:00,BSSE-6th,BSSE,Software Engineering,6,44,Artificial Intelligence,Theory,Mr. Awais Shaukat,ENG-4,English Dept,45
+Friday,11:30 - 01:00,BSSE-7th,BSSE,Software Engineering,7,38,Final Year Project,Theory,Mr. Salman Shahid,CS-5,CS Dept,40
+Friday,11:30 - 01:00,BSSE-8th,BSSE,Software Engineering,8,36,Application Development,Theory,Mr. Ahsan Aftab,CS-8,CS Dept,40
+Friday,02:00 - 03:30,BSAI-2,BSAI,Artificial Intelligence,2,50,Pakistan Studies,Theory,Dr. Muhammad Arslan Rauf,Old-DLD,Old DLD,50
+Friday,02:00 - 03:30,BSAI-3A,BSAI,Artificial Intelligence,3,40,FQ II,Theory,Dr. Innayat Ullah,CS-10,CS Dept,40
+Friday,02:00 - 03:30,BSAI-3B,BSAI,Artificial Intelligence,3,40,Digital Marketing,Theory,Ms. Sara Naeem,CS-15,CS Dept,40
+Friday,02:00 - 03:30,BSAI-5th,BSAI,Artificial Intelligence,5,42,Machine Learning-T,Theory,Ms. Saira Ishtiaq,ENG-6,English Dept,45
+Friday,02:00 - 03:30,BSCS-1A,BSCS,Computer Science,1,45,Pakistan Studies,Theory,Dr. Muhammad Nawaz,ENG-1,English Dept,45
+Friday,02:00 - 03:30,BSCS-3B,BSCS,Computer Science,3,40,Database Systems-T,Theory,Ms. Bushra Majeed,CS-16,CS Dept,40
+Friday,02:00 - 03:30,BSCS-4,BSCS,Computer Science,4,52,Advanced Programming (VP),Theory,Mr. Zubair Afzal,CS-1,CS Dept,70
+Friday,02:00 - 03:30,BSCS-5B,BSCS,Computer Science,5,40,Computer Architecture,Theory,Ms. Sajeela Bano,CS-5,CS Dept,40
+Friday,02:00 - 03:30,BSCS-6th,BSCS,Computer Science,6,44,Technical and Business Writing,Theory,Ms. Aneela Zaheer,ENG-4,English Dept,45
+Friday,02:00 - 03:30,BSIT-2nd,BSIT,Information Technology,2,45,Discrete Structures,Theory,Dr. Muhammad Abdul Basit,ENG-2,English Dept,45
+Friday,02:00 - 03:30,BSIT-3rd,BSIT,Information Technology,3,42,Data Structures,Theory,Mr. Aized Amin Soofi,ENG-7,English Dept,45
+Friday,02:00 - 03:30,BSIT-6th,BSIT,Information Technology,6,40,Mobile Application Development,Theory,Mr. Ehtisham Hassan,CS-11,CS Dept,40
+Friday,02:00 - 03:30,BSIT-7th,BSIT,Information Technology,7,38,Virtual System Services,Theory,Ms. Ambreen Ramay,CS-6,CS Dept,40
+Friday,02:00 - 03:30,BSSE-2nd,BSSE,Software Engineering,2,45,Object Oriented Programming,Theory,Mr. Hamid Nawaz,ENG-3,English Dept,45
+Friday,02:00 - 03:30,BSSE-3rd (A),BSSE,Software Engineering,3,40,Linear Algebra,Theory,Dr. Rabia,CS-12,CS Dept,40
+Friday,02:00 - 03:30,BSSE-5th (A),BSSE,Software Engineering,5,40,Human Computer Interaction & Computer Graphics,Theory,Mr. Muhammad Umar,CS-13,CS Dept,40
+Friday,02:00 - 03:30,BSSE-5th (B),BSSE,Software Engineering,5,40,Software Construction and Development,Theory,Ms. Rabia Maqbool,CS-14,CS Dept,40
+Friday,02:00 - 03:30,BSSE-6th,BSSE,Software Engineering,6,44,Technical & Business Writing,Theory,Ms. Tehmina Tahi,ENG-5,English Dept,45
+Friday,03:30 - 05:00,BSAI-5th,BSAI,Artificial Intelligence,5,42,Software Engineering,Theory,Mr. Subhan Arif,ENG-4,English Dept,45
+Friday,03:30 - 05:00,BSCS-1B,BSCS,Computer Science,1,45,Pre Math-I,Theory,Dr. Aqsa Nazir,ENG-1,English Dept,45
+Friday,03:30 - 05:00,BSCS-4,BSCS,Computer Science,4,52,Software Engineering,Theory,Mr. Salman Khizer,CS-1,CS Dept,70
+Friday,03:30 - 05:00,BSCS-5A,BSCS,Computer Science,5,40,Statistics and Probability,Theory,Ms. Misbah Chaudhry,CS-11,CS Dept,40
+Friday,03:30 - 05:00,BSCS-7th,BSCS,Computer Science,7,38,Compiler Construction,Theory,Ms. Kalsoom Fatima,CS-16,CS Dept,40
+Friday,03:30 - 05:00,BSIT-3rd,BSIT,Information Technology,3,42,Intro. to Psychology,Theory,Ms. Aneela Nazir,ENG-3,English Dept,45
+Friday,03:30 - 05:00,BSIT-5th,BSIT,Information Technology,5,40,Applied Phy/DLD Lab,Lab,Dr. Tahira Ahmed,CS-10,CS Dept,40
+Friday,03:30 - 05:00,BSIT-6th,BSIT,Information Technology,6,40,Web Technologies,Theory,Ms. Naila Batool,CS-14,CS Dept,40
+Friday,03:30 - 05:00,BSSE-3rd (A),BSSE,Software Engineering,3,40,Software Requirement Engineering,Theory,Mr. Muhammad Umer Ghani,CS-13,CS Dept,40
+Friday,03:30 - 05:00,BSSE-4th,BSSE,Software Engineering,4,45,Operating System,Theory,Ms. Ayesha Ayub,ENG-2,English Dept,45
+Friday,03:30 - 05:00,BSSE-5th (B),BSSE,Software Engineering,5,40,Web Engineering,Theory,Ms. Naila Nawaz,CS-12,CS Dept,40
+Friday,03:30 - 05:00,BSSE-7th,BSSE,Software Engineering,7,38,Parallel and Distributed Computing,Theory,Ms. Hina Zafar,CS-15,CS Dept,40
+Friday,03:30 - 05:00,BSSE-8th,BSSE,Software Engineering,8,36,Final Year Project,Theory,Mr. Salman Shahid,CS-5,CS Dept,40

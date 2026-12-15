@@ -1,0 +1,1989 @@
+{
+  "term": "Fall 2026",
+  "university": "NUML University Faisalabad",
+  "summary": {
+    "total_classrooms": 32,
+    "total_faculty": 64,
+    "total_programs": 4,
+    "total_sections": 35
+  },
+  "classrooms": [
+    {
+      "code": "Old-DLD",
+      "building": "Old DLD",
+      "capacity": 50,
+      "room_type": "DLD / Lecture Hall"
+    },
+    {
+      "code": "ENG-1",
+      "building": "English Dept",
+      "capacity": 45,
+      "room_type": "Lecture Hall"
+    },
+    {
+      "code": "ENG-2",
+      "building": "English Dept",
+      "capacity": 45,
+      "room_type": "Lecture Hall"
+    },
+    {
+      "code": "ENG-3",
+      "building": "English Dept",
+      "capacity": 45,
+      "room_type": "Lecture Hall"
+    },
+    {
+      "code": "ENG-4",
+      "building": "English Dept",
+      "capacity": 45,
+      "room_type": "Lecture Hall"
+    },
+    {
+      "code": "ENG-5",
+      "building": "English Dept",
+      "capacity": 45,
+      "room_type": "Lecture Hall"
+    },
+    {
+      "code": "ENG-6",
+      "building": "English Dept",
+      "capacity": 45,
+      "room_type": "Lecture Hall"
+    },
+    {
+      "code": "ENG-7",
+      "building": "English Dept",
+      "capacity": 45,
+      "room_type": "Lecture Hall"
+    },
+    {
+      "code": "ENG-8",
+      "building": "English Dept",
+      "capacity": 45,
+      "room_type": "Lecture Hall"
+    },
+    {
+      "code": "MS-1",
+      "building": "MS Dept",
+      "capacity": 40,
+      "room_type": "Lecture Hall"
+    },
+    {
+      "code": "MS-2",
+      "building": "MS Dept",
+      "capacity": 40,
+      "room_type": "Lecture Hall"
+    },
+    {
+      "code": "MS-3",
+      "building": "MS Dept",
+      "capacity": 40,
+      "room_type": "Lecture Hall"
+    },
+    {
+      "code": "MS-4",
+      "building": "MS Dept",
+      "capacity": 40,
+      "room_type": "Lecture Hall"
+    },
+    {
+      "code": "MS-5",
+      "building": "MS Dept",
+      "capacity": 40,
+      "room_type": "Lecture Hall"
+    },
+    {
+      "code": "MS-6",
+      "building": "MS Dept",
+      "capacity": 40,
+      "room_type": "Lecture Hall"
+    },
+    {
+      "code": "MS-7",
+      "building": "MS Dept",
+      "capacity": 40,
+      "room_type": "Lecture Hall"
+    },
+    {
+      "code": "CS-1",
+      "building": "CS Dept",
+      "capacity": 70,
+      "room_type": "Large Lecture Hall"
+    },
+    {
+      "code": "CS-2",
+      "building": "CS Dept",
+      "capacity": 70,
+      "room_type": "Large Lecture Hall"
+    },
+    {
+      "code": "CS-3",
+      "building": "CS Dept",
+      "capacity": 70,
+      "room_type": "Large Lecture Hall"
+    },
+    {
+      "code": "CS-4",
+      "building": "CS Dept",
+      "capacity": 70,
+      "room_type": "Large Lecture Hall"
+    },
+    {
+      "code": "CS-5",
+      "building": "CS Dept",
+      "capacity": 40,
+      "room_type": "CS Classroom / Lab"
+    },
+    {
+      "code": "CS-6",
+      "building": "CS Dept",
+      "capacity": 40,
+      "room_type": "CS Classroom / Lab"
+    },
+    {
+      "code": "CS-7",
+      "building": "CS Dept",
+      "capacity": 40,
+      "room_type": "CS Classroom / Lab"
+    },
+    {
+      "code": "CS-8",
+      "building": "CS Dept",
+      "capacity": 40,
+      "room_type": "CS Classroom / Lab"
+    },
+    {
+      "code": "CS-9",
+      "building": "CS Dept",
+      "capacity": 40,
+      "room_type": "CS Classroom / Lab"
+    },
+    {
+      "code": "CS-10",
+      "building": "CS Dept",
+      "capacity": 40,
+      "room_type": "CS Classroom / Lab"
+    },
+    {
+      "code": "CS-11",
+      "building": "CS Dept",
+      "capacity": 40,
+      "room_type": "CS Classroom / Lab"
+    },
+    {
+      "code": "CS-12",
+      "building": "CS Dept",
+      "capacity": 40,
+      "room_type": "CS Classroom / Lab"
+    },
+    {
+      "code": "CS-13",
+      "building": "CS Dept",
+      "capacity": 40,
+      "room_type": "CS Classroom / Lab"
+    },
+    {
+      "code": "CS-14",
+      "building": "CS Dept",
+      "capacity": 40,
+      "room_type": "CS Classroom / Lab"
+    },
+    {
+      "code": "CS-15",
+      "building": "CS Dept",
+      "capacity": 40,
+      "room_type": "CS Classroom / Lab"
+    },
+    {
+      "code": "CS-16",
+      "building": "CS Dept",
+      "capacity": 40,
+      "room_type": "CS Classroom / Lab"
+    }
+  ],
+  "faculty": [
+    {
+      "emp_id": 1,
+      "name": "Dr. Aqsa Nazir",
+      "category": "Doctor",
+      "department": "Mathematics",
+      "courses": [
+        "Pre Math-I",
+        "Pre Math-II",
+        "Calculus & Analytical Geometry",
+        "Probability & Statistics"
+      ]
+    },
+    {
+      "emp_id": 2,
+      "name": "Dr. Muhammad Nawaz",
+      "category": "Doctor",
+      "department": "Humanities",
+      "courses": [
+        "Pakistan Studies",
+        "Ideology and Constitution of Pakistan"
+      ]
+    },
+    {
+      "emp_id": 3,
+      "name": "Dr. Tahira Ahmed",
+      "category": "Doctor",
+      "department": "Applied Physics",
+      "courses": [
+        "Applied Physics",
+        "Applied Physics Lab / App. Physics/DLD Lab",
+        "Calculus"
+      ]
+    },
+    {
+      "emp_id": 4,
+      "name": "Dr. Muhammad Arslan Rauf",
+      "category": "Doctor",
+      "department": "Computer Science",
+      "courses": [
+        "Pakistan Studies",
+        "AICT-T",
+        "Computer Networks-T"
+      ]
+    },
+    {
+      "emp_id": 5,
+      "name": "Dr. Innayat Ullah",
+      "category": "Doctor",
+      "department": "Islamic Studies",
+      "courses": [
+        "Fehm-e-Quran (FQ I / FQ II / Holy Quran)"
+      ]
+    },
+    {
+      "emp_id": 6,
+      "name": "Dr. Muhammad Abdul Basit",
+      "category": "Doctor",
+      "department": "Mathematics",
+      "courses": [
+        "Discrete Structures",
+        "Multivariable Calculus"
+      ]
+    },
+    {
+      "emp_id": 7,
+      "name": "Dr. Rabia",
+      "category": "Doctor",
+      "department": "Mathematics",
+      "courses": [
+        "Calculus & Analytical Geometry",
+        "Linear Algebra"
+      ]
+    },
+    {
+      "emp_id": 8,
+      "name": "Dr. Muhammad Pervez Akhtar",
+      "category": "Doctor",
+      "department": "Computer Science",
+      "courses": [
+        "Analysis of Algorithm"
+      ]
+    },
+    {
+      "emp_id": 9,
+      "name": "Dr. Naeem Raza",
+      "category": "Doctor",
+      "department": "Information Technology",
+      "courses": [
+        "Internet of Things (IoT)",
+        "Fundamentals of DevOps"
+      ]
+    },
+    {
+      "emp_id": 10,
+      "name": "Mr. Muhammad Sami Aqeel",
+      "category": "Male Lecturer",
+      "department": "Computer Science",
+      "courses": [
+        "PF-T (Programming Fundamentals - Theory)",
+        "PF-Lab",
+        "Automata Theory"
+      ]
+    },
+    {
+      "emp_id": 11,
+      "name": "Mr. Kaleem Abbas",
+      "category": "Male Lecturer",
+      "department": "Islamic Studies",
+      "courses": [
+        "Islamic Studies"
+      ]
+    },
+    {
+      "emp_id": 12,
+      "name": "Mr. Hamid Nawaz",
+      "category": "Male Lecturer",
+      "department": "Computer Science",
+      "courses": [
+        "OOP-T (Object-Oriented Programming - Theory)",
+        "OOP-Lab",
+        "Operating System",
+        "Professional Practices"
+      ]
+    },
+    {
+      "emp_id": 13,
+      "name": "Mr. Rao Umer Farooq",
+      "category": "Male Lecturer",
+      "department": "Information Technology",
+      "courses": [
+        "Discrete Structures",
+        "Digital Marketing",
+        "Information Security",
+        "Information Security Lab"
+      ]
+    },
+    {
+      "emp_id": 14,
+      "name": "Mr. Aized Amin Soofi",
+      "category": "Male Lecturer",
+      "department": "Computer Science",
+      "courses": [
+        "Data Structures - T"
+      ]
+    },
+    {
+      "emp_id": 15,
+      "name": "Mr. Awais Shaukat",
+      "category": "Male Lecturer",
+      "department": "Artificial Intelligence",
+      "courses": [
+        "DLD-T (Digital Logic Design - Theory)",
+        "DLD-Lab",
+        "Artificial Intelligence-T",
+        "COAL-T"
+      ]
+    },
+    {
+      "emp_id": 16,
+      "name": "Mr. Muhammad Azeem",
+      "category": "Male Lecturer",
+      "department": "Computer Science",
+      "courses": [
+        "Database Systems-T",
+        "Web Technology",
+        "Digital Marketing"
+      ]
+    },
+    {
+      "emp_id": 17,
+      "name": "Mr. Syead Ali Hamza",
+      "category": "Male Lecturer",
+      "department": "Computer Science",
+      "courses": [
+        "Data Structures-Lab",
+        "Web Technology-Lab",
+        "Web Engineering-Lab"
+      ]
+    },
+    {
+      "emp_id": 18,
+      "name": "Mr. Naveed Anjum",
+      "category": "Male Lecturer",
+      "department": "Software Engineering",
+      "courses": [
+        "Professional Practices",
+        "SW Testing & QA-T",
+        "Analysis of Algorithm"
+      ]
+    },
+    {
+      "emp_id": 19,
+      "name": "Mr. Zubair Afzal",
+      "category": "Male Lecturer",
+      "department": "Computer Science",
+      "courses": [
+        "Advanced Programming (VP)",
+        "Advanced Programming (VP)-Lab",
+        "Mobile Application Development",
+        "KR & R-T"
+      ]
+    },
+    {
+      "emp_id": 20,
+      "name": "Mr. Usman Rasheed",
+      "category": "Male Lecturer",
+      "department": "Computer Science",
+      "courses": [
+        "COAL-T",
+        "Analysis of Algorithm",
+        "Computer Organization & Assembly Language",
+        "IoT"
+      ]
+    },
+    {
+      "emp_id": 21,
+      "name": "Mr. Salman Shahid",
+      "category": "Male Lecturer",
+      "department": "Computer Science",
+      "courses": [
+        "Data Structures-Lab",
+        "Database Systems-Lab",
+        "FYP Lab",
+        "KR & R Lab"
+      ]
+    },
+    {
+      "emp_id": 22,
+      "name": "Mr. Hassan Raza",
+      "category": "Male Lecturer",
+      "department": "Management Sciences",
+      "courses": [
+        "Economics for Computing"
+      ]
+    },
+    {
+      "emp_id": 23,
+      "name": "Mr. Muhammad Mounas Samim",
+      "category": "Male Lecturer",
+      "department": "Management Sciences",
+      "courses": [
+        "Accounting Fundamentals"
+      ]
+    },
+    {
+      "emp_id": 24,
+      "name": "Mr. Subhan Arif",
+      "category": "Male Lecturer",
+      "department": "Software Engineering",
+      "courses": [
+        "Software Engineering"
+      ]
+    },
+    {
+      "emp_id": 25,
+      "name": "Mr. Usama Shazore",
+      "category": "Male Lecturer",
+      "department": "Artificial Intelligence",
+      "courses": [
+        "Programming Fundamentals-Lab",
+        "Artificial Intelligence",
+        "Artificial Intelligence-Lab",
+        "Visual Programming",
+        "Visual Programming-Lab",
+        "Professional Practices"
+      ]
+    },
+    {
+      "emp_id": 26,
+      "name": "Mr. Salman Khizer",
+      "category": "Male Lecturer",
+      "department": "Software Engineering",
+      "courses": [
+        "Software Engineering",
+        "Software Design Architecture",
+        "Database Systems"
+      ]
+    },
+    {
+      "emp_id": 27,
+      "name": "Mr. Muhammad Umer Ghani",
+      "category": "Male Lecturer",
+      "department": "Software Engineering",
+      "courses": [
+        "Software Requirement Engineering",
+        "Software Requirement Engineering-Lab"
+      ]
+    },
+    {
+      "emp_id": 28,
+      "name": "Mr. Asad Shakoor",
+      "category": "Male Lecturer",
+      "department": "Information Technology",
+      "courses": [
+        "Data Structures",
+        "Data Structures-Lab",
+        "Professional Practices",
+        "Database Administration & Management",
+        "Database Administration & Management-Lab"
+      ]
+    },
+    {
+      "emp_id": 29,
+      "name": "Mr. H.M. Adnan Asghar",
+      "category": "Male Lecturer",
+      "department": "Computer Science",
+      "courses": [
+        "Data Structures",
+        "Data Structures-Lab",
+        "Programming Fundamentals-Lab"
+      ]
+    },
+    {
+      "emp_id": 30,
+      "name": "Mr. Muhammad Umar",
+      "category": "Male Lecturer",
+      "department": "Software Engineering",
+      "courses": [
+        "HCI & Computer Graphics",
+        "HCI & Computer Graphics Lab",
+        "Software Quality Engineering",
+        "Software Quality Engineering-Lab"
+      ]
+    },
+    {
+      "emp_id": 31,
+      "name": "Mr. Ahsan Aftab",
+      "category": "Male Lecturer",
+      "department": "Software Engineering",
+      "courses": [
+        "Web Engineering",
+        "Web Engineering-Lab",
+        "Game Application Development-Lab",
+        "Application Development"
+      ]
+    },
+    {
+      "emp_id": 32,
+      "name": "Mr. Ehtisham Hassan",
+      "category": "Male Lecturer",
+      "department": "Software Engineering",
+      "courses": [
+        "Mobile Application Development",
+        "Mobile Application Development-Lab",
+        "Software Project Management",
+        "Software Project Management-Lab"
+      ]
+    },
+    {
+      "emp_id": 33,
+      "name": "Mr. Muhammad Arshad",
+      "category": "Male Lecturer",
+      "department": "Humanities",
+      "courses": [
+        "Chinese Foreign Language"
+      ]
+    },
+    {
+      "emp_id": 34,
+      "name": "Ms. Zubia Shakeel",
+      "category": "Female Lecturer",
+      "department": "English",
+      "courses": [
+        "Functional English"
+      ]
+    },
+    {
+      "emp_id": 35,
+      "name": "Ms. Sehar Elahi",
+      "category": "Female Lecturer",
+      "department": "Computer Science",
+      "courses": [
+        "AICT-Lab",
+        "DLD-Lab",
+        "OOP-Lab",
+        "COAL-Lab"
+      ]
+    },
+    {
+      "emp_id": 36,
+      "name": "Ms. Ayesha Ayub",
+      "category": "Female Lecturer",
+      "department": "Computer Science",
+      "courses": [
+        "AICT-T",
+        "Operating System-T",
+        "Operating System-Lab",
+        "Professional Practices",
+        "Digital Marketing"
+      ]
+    },
+    {
+      "emp_id": 37,
+      "name": "Ms. Faiza",
+      "category": "Female Lecturer",
+      "department": "Computer Science",
+      "courses": [
+        "AICT-Lab",
+        "Database Systems-Lab",
+        "Operating System-Lab",
+        "P & DC-Lab"
+      ]
+    },
+    {
+      "emp_id": 38,
+      "name": "Ms. Mahin Bhatti",
+      "category": "Female Lecturer",
+      "department": "English",
+      "courses": [
+        "Expository Writing",
+        "Functional English"
+      ]
+    },
+    {
+      "emp_id": 39,
+      "name": "Ms. Fatima Nisar",
+      "category": "Female Lecturer",
+      "department": "Humanities",
+      "courses": [
+        "Civics and Comm. Engt."
+      ]
+    },
+    {
+      "emp_id": 40,
+      "name": "Ms. Sara Naeem",
+      "category": "Female Lecturer",
+      "department": "Computer Science",
+      "courses": [
+        "Digital Marketing",
+        "OOP-T",
+        "FQ II",
+        "Professional Practices"
+      ]
+    },
+    {
+      "emp_id": 41,
+      "name": "Ms. Tayyeba Shahzadi",
+      "category": "Female Lecturer",
+      "department": "Mathematics",
+      "courses": [
+        "Linear Algebra",
+        "Multivariable Calculus",
+        "Intro. to Psychology",
+        "Civics & Community Engagement"
+      ]
+    },
+    {
+      "emp_id": 42,
+      "name": "Ms. Kalsoom Fatima",
+      "category": "Female Lecturer",
+      "department": "Computer Science",
+      "courses": [
+        "DLD-T",
+        "Software Engineering",
+        "Automata Theory",
+        "Compiler Construction",
+        "Compiler Construction Lab"
+      ]
+    },
+    {
+      "emp_id": 43,
+      "name": "Ms. Noor Eman",
+      "category": "Female Lecturer",
+      "department": "Artificial Intelligence",
+      "courses": [
+        "Artificial Intelligence LAB",
+        "PF-Lab",
+        "HCI & CG-Lab",
+        "DLD-Lab"
+      ]
+    },
+    {
+      "emp_id": 44,
+      "name": "Ms. Misbah Chaudhry",
+      "category": "Female Lecturer",
+      "department": "Mathematics",
+      "courses": [
+        "Statistics and Probability"
+      ]
+    },
+    {
+      "emp_id": 45,
+      "name": "Ms. Sajeela Bano",
+      "category": "Female Lecturer",
+      "department": "Computer Science",
+      "courses": [
+        "Computer Architecture",
+        "Computer Architecture-Lab"
+      ]
+    },
+    {
+      "emp_id": 46,
+      "name": "Ms. Naila Nawaz",
+      "category": "Female Lecturer",
+      "department": "Artificial Intelligence",
+      "courses": [
+        "Web Engineering",
+        "P & DC",
+        "PF-T",
+        "ANN & DL-T"
+      ]
+    },
+    {
+      "emp_id": 47,
+      "name": "Ms. Bushra Majeed",
+      "category": "Female Lecturer",
+      "department": "Computer Science",
+      "courses": [
+        "Advanced DBMS",
+        "Advanced DBMS-Lab",
+        "HCI & CG-T",
+        "Data Structures-T",
+        "Database Systems-T"
+      ]
+    },
+    {
+      "emp_id": 48,
+      "name": "Ms. Saira Ishtiaq",
+      "category": "Female Lecturer",
+      "department": "Artificial Intelligence",
+      "courses": [
+        "Machine Learning-T",
+        "Machine Learning-Lab",
+        "Programming for AI",
+        "Programming for AI-Lab"
+      ]
+    },
+    {
+      "emp_id": 49,
+      "name": "Ms. Aneela Zaheer",
+      "category": "Female Lecturer",
+      "department": "English",
+      "courses": [
+        "Technical and Business Writing"
+      ]
+    },
+    {
+      "emp_id": 50,
+      "name": "Ms. Sehrish Maqbool",
+      "category": "Female Lecturer",
+      "department": "Software Engineering",
+      "courses": [
+        "Programming Fundamentals",
+        "Professional Practices"
+      ]
+    },
+    {
+      "emp_id": 51,
+      "name": "Ms. Rabia Maqbool",
+      "category": "Female Lecturer",
+      "department": "Software Engineering",
+      "courses": [
+        "AICT",
+        "Software Const. & Devel.",
+        "Software Const. & Devel. Lab",
+        "Database Systems Lab"
+      ]
+    },
+    {
+      "emp_id": 52,
+      "name": "Ms. Wajiha Saleem",
+      "category": "Female Lecturer",
+      "department": "Information Technology",
+      "courses": [
+        "AICT-Lab"
+      ]
+    },
+    {
+      "emp_id": 53,
+      "name": "Ms. Maida Zafar",
+      "category": "Female Lecturer",
+      "department": "English",
+      "courses": [
+        "Functional English"
+      ]
+    },
+    {
+      "emp_id": 54,
+      "name": "Ms. Naila Batool",
+      "category": "Female Lecturer",
+      "department": "Information Technology",
+      "courses": [
+        "Computer Networks",
+        "Computer Networks-Lab",
+        "Web Technologies",
+        "Web Technologies-Lab"
+      ]
+    },
+    {
+      "emp_id": 55,
+      "name": "Ms. Nousheen Zafar",
+      "category": "Female Lecturer",
+      "department": "Mathematics",
+      "courses": [
+        "Linear Algebra",
+        "Multivariable Calculus"
+      ]
+    },
+    {
+      "emp_id": 56,
+      "name": "Ms. Saba Tanveer",
+      "category": "Female Lecturer",
+      "department": "Management Sciences",
+      "courses": [
+        "Entrepreneurship"
+      ]
+    },
+    {
+      "emp_id": 57,
+      "name": "Ms. Kainat Amjad",
+      "category": "Female Lecturer",
+      "department": "Software Engineering",
+      "courses": [
+        "Digital Logic Design",
+        "Digital Logic Lab",
+        "Analysis of Algorithm",
+        "AICT",
+        "AICT-Lab"
+      ]
+    },
+    {
+      "emp_id": 58,
+      "name": "Ms. Sana Saeed",
+      "category": "Female Lecturer",
+      "department": "Information Technology",
+      "courses": [
+        "Digital Logic Design",
+        "Digital Logic Lab",
+        "Computer Organization & Assembly Language",
+        "CO&AL-Lab"
+      ]
+    },
+    {
+      "emp_id": 59,
+      "name": "Ms. Saba Akram",
+      "category": "Female Lecturer",
+      "department": "Software Engineering",
+      "courses": [
+        "Computer Networks",
+        "Computer Networks-Lab",
+        "Software Testing",
+        "Software Testing-Lab"
+      ]
+    },
+    {
+      "emp_id": 60,
+      "name": "Ms. Tehmina Tahi",
+      "category": "Female Lecturer",
+      "department": "English",
+      "courses": [
+        "Technical & Business Writing"
+      ]
+    },
+    {
+      "emp_id": 61,
+      "name": "Ms. Hina Zafar",
+      "category": "Female Lecturer",
+      "department": "Computer Science",
+      "courses": [
+        "Parallel and Distributed Computing (P&DC)",
+        "P&DC-Lab",
+        "Computer Networks"
+      ]
+    },
+    {
+      "emp_id": 62,
+      "name": "Ms. Rubeela Alam",
+      "category": "Female Lecturer",
+      "department": "English",
+      "courses": [
+        "Expository Writing",
+        "Functional English"
+      ]
+    },
+    {
+      "emp_id": 63,
+      "name": "Ms. Aneela Nazir",
+      "category": "Female Lecturer",
+      "department": "Humanities",
+      "courses": [
+        "Intro. to Psychology"
+      ]
+    },
+    {
+      "emp_id": 64,
+      "name": "Ms. Ambreen Ramay",
+      "category": "Female Lecturer",
+      "department": "Information Technology",
+      "courses": [
+        "System & Network Administration",
+        "System & Network Administration-Lab",
+        "IT Infrastructure",
+        "IT Infrastructure-Lab",
+        "Virtual System Services",
+        "Virtual System Services Lab"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "code": "BSCS-1A",
+      "program": "BSCS",
+      "department": "Computer Science",
+      "semester": 1,
+      "strength": 45,
+      "shift": "Morning",
+      "subjects": [
+        "Functional English",
+        "PF-T",
+        "PF-Lab",
+        "Islamic Studies",
+        "Pakistan Studies",
+        "Pre Math-I",
+        "AICT-T",
+        "AICT-Lab",
+        "Applied Physics",
+        "Applied Physics Lab"
+      ]
+    },
+    {
+      "code": "BSCS-1B",
+      "program": "BSCS",
+      "department": "Computer Science",
+      "semester": 1,
+      "strength": 45,
+      "shift": "Morning",
+      "subjects": [
+        "Applied Physics",
+        "Applied Physics Lab",
+        "Functional English",
+        "PF-T",
+        "PF-Lab",
+        "Islamic Studies",
+        "Pre Math-I",
+        "Pakistan Studies",
+        "AICT-T",
+        "AICT-Lab"
+      ]
+    },
+    {
+      "code": "BSCS-2",
+      "program": "BSCS",
+      "department": "Computer Science",
+      "semester": 2,
+      "strength": 55,
+      "shift": "Morning",
+      "subjects": [
+        "Pre Math-II",
+        "Expository Writing",
+        "Discrete Structures",
+        "OOP-Lab",
+        "OOP-T",
+        "Ideology and Constitution of Pakistan",
+        "Calculus and Analytical Geometry",
+        "Civics and Comm. Engt."
+      ]
+    },
+    {
+      "code": "BSCS-3A",
+      "program": "BSCS",
+      "department": "Computer Science",
+      "semester": 3,
+      "strength": 40,
+      "shift": "Morning",
+      "subjects": [
+        "Data Structures-T",
+        "Data Structures-Lab",
+        "Digital Marketing",
+        "DLD-T",
+        "DLD-Lab",
+        "Database Systems-T",
+        "Database Systems-Lab",
+        "Fehm-e-Quran 1",
+        "Linear Algebra"
+      ]
+    },
+    {
+      "code": "BSCS-3B",
+      "program": "BSCS",
+      "department": "Computer Science",
+      "semester": 3,
+      "strength": 40,
+      "shift": "Morning",
+      "subjects": [
+        "Digital Marketing",
+        "Linear Algebra",
+        "Data Structures-T",
+        "Data Structures-Lab",
+        "Database Systems-T",
+        "Database Systems-Lab",
+        "Fehm-e-Quran 1",
+        "DLD-T",
+        "DLD-Lab"
+      ]
+    },
+    {
+      "code": "BSCS-4",
+      "program": "BSCS",
+      "department": "Computer Science",
+      "semester": 4,
+      "strength": 52,
+      "shift": "Morning",
+      "subjects": [
+        "Professional Practices",
+        "Software Engineering",
+        "Web Technology",
+        "Web Technology-Lab",
+        "Advanced Programming (VP)",
+        "Advanced Programming (VP)-Lab",
+        "COAL-Lab",
+        "COAL-T",
+        "Artificial Intelligence LAB",
+        "Artificial Intelligence-T"
+      ]
+    },
+    {
+      "code": "BSCS-5A",
+      "program": "BSCS",
+      "department": "Computer Science",
+      "semester": 5,
+      "strength": 40,
+      "shift": "Morning",
+      "subjects": [
+        "Multivariable Calculus",
+        "Statistics and Probability",
+        "Automata Theory",
+        "Operating System-T",
+        "Operating System-Lab",
+        "Computer Architecture-Lab",
+        "Computer Architecture",
+        "Web Engineering-Lab",
+        "Web Engineering"
+      ]
+    },
+    {
+      "code": "BSCS-5B",
+      "program": "BSCS",
+      "department": "Computer Science",
+      "semester": 5,
+      "strength": 40,
+      "shift": "Morning",
+      "subjects": [
+        "Web Engineering",
+        "Web Engineering-Lab",
+        "Statistics and Probability",
+        "Computer Architecture-Lab",
+        "Computer Architecture",
+        "Operating System-Lab",
+        "Operating System-T",
+        "Automata Theory",
+        "Multivariable Calculus"
+      ]
+    },
+    {
+      "code": "BSCS-6th",
+      "program": "BSCS",
+      "department": "Computer Science",
+      "semester": 6,
+      "strength": 44,
+      "shift": "Morning",
+      "subjects": [
+        "Mobile Application Development",
+        "Mobile Application Development-Lab",
+        "Computer Networks-T",
+        "Computer Networks-Lab",
+        "Advanced DBMS",
+        "Advanced DBMS-Lab",
+        "Analysis of Algorithm",
+        "Machine Learning-T",
+        "Machine Learning-Lab",
+        "Technical and Business Writing"
+      ]
+    },
+    {
+      "code": "BSCS-7th",
+      "program": "BSCS",
+      "department": "Computer Science",
+      "semester": 7,
+      "strength": 38,
+      "shift": "Morning",
+      "subjects": [
+        "P&DC-Lab",
+        "P&DC",
+        "Compiler Construction",
+        "Compiler Construction Lab",
+        "HCI & CG-T",
+        "HCI & CG-Lab",
+        "SW Testing & QA-Lab",
+        "SW Testing & QA-T"
+      ]
+    },
+    {
+      "code": "BSCS-8th",
+      "program": "BSCS",
+      "department": "Computer Science",
+      "semester": 8,
+      "strength": 36,
+      "shift": "Morning",
+      "subjects": [
+        "Economics for Computing",
+        "Mobile Application Development",
+        "Mobile Application Development-Lab",
+        "P&DC"
+      ]
+    },
+    {
+      "code": "BSAI-1st",
+      "program": "BSAI",
+      "department": "Artificial Intelligence",
+      "semester": 1,
+      "strength": 55,
+      "shift": "Morning",
+      "subjects": [
+        "Functional English",
+        "AICT-T",
+        "AICT-Lab",
+        "Discrete Structures",
+        "Pre Math-I",
+        "Islamic Studies",
+        "PF-T",
+        "PF-Lab",
+        "Applied Physics",
+        "Applied Physics Lab"
+      ]
+    },
+    {
+      "code": "BSAI-2",
+      "program": "BSAI",
+      "department": "Artificial Intelligence",
+      "semester": 2,
+      "strength": 50,
+      "shift": "Morning",
+      "subjects": [
+        "Pre Math-II",
+        "Calculus and Analytical Geometry",
+        "DLD-T",
+        "DLD-Lab",
+        "OOP-T",
+        "OOP-Lab",
+        "Expository Writing",
+        "Pakistan Studies",
+        "Civics and Comm. Engt.",
+        "Fehm-e-Quran 1"
+      ]
+    },
+    {
+      "code": "BSAI-3A",
+      "program": "BSAI",
+      "department": "Artificial Intelligence",
+      "semester": 3,
+      "strength": 40,
+      "shift": "Morning",
+      "subjects": [
+        "Data Structures-Lab",
+        "Statistics and Probability",
+        "Multivariable Calculus",
+        "Programming for AI",
+        "Programming for AI-Lab",
+        "Digital Marketing",
+        "Professional Practices",
+        "FQ II",
+        "Data Structures-T"
+      ]
+    },
+    {
+      "code": "BSAI-3B",
+      "program": "BSAI",
+      "department": "Artificial Intelligence",
+      "semester": 3,
+      "strength": 40,
+      "shift": "Morning",
+      "subjects": [
+        "Programming for AI",
+        "Programming for AI-Lab",
+        "Data Structures-T",
+        "Data Structures-Lab",
+        "Multivariable Calculus",
+        "Professional Practices",
+        "Digital Marketing",
+        "Statistics and Probability",
+        "FQ II"
+      ]
+    },
+    {
+      "code": "BSAI-4th",
+      "program": "BSAI",
+      "department": "Artificial Intelligence",
+      "semester": 4,
+      "strength": 45,
+      "shift": "Morning",
+      "subjects": [
+        "Linear Algebra",
+        "Digital Marketing",
+        "Database Systems-Lab",
+        "Database Systems-T",
+        "Artificial Intelligence-T",
+        "Artificial Intelligence LAB",
+        "Analysis of Algorithm",
+        "Advance Statistics",
+        "Advance Statistics-Lab"
+      ]
+    },
+    {
+      "code": "BSAI-5th",
+      "program": "BSAI",
+      "department": "Artificial Intelligence",
+      "semester": 5,
+      "strength": 42,
+      "shift": "Morning",
+      "subjects": [
+        "Accounting Fundamentals",
+        "ANN & DL-T",
+        "ANN & DL-Lab",
+        "Machine Learning-Lab",
+        "Machine Learning-T",
+        "FYP Lab",
+        "KR & R-Lab",
+        "KR & R-T",
+        "Software Engineering",
+        "COAL-T",
+        "COAL-Lab"
+      ]
+    },
+    {
+      "code": "BSSE-1st",
+      "program": "BSSE",
+      "department": "Software Engineering",
+      "semester": 1,
+      "strength": 56,
+      "shift": "Morning",
+      "subjects": [
+        "Programming Fundamentals",
+        "Programming Fundamentals-Lab",
+        "Islamic Studies",
+        "AICT",
+        "AICT-Lab",
+        "Applied Physics",
+        "Physics Lab / Applied Phy/DLD Lab",
+        "Pre Math-1",
+        "Pakistan Studies",
+        "Functional English"
+      ]
+    },
+    {
+      "code": "BSSE-2nd",
+      "program": "BSSE",
+      "department": "Software Engineering",
+      "semester": 2,
+      "strength": 45,
+      "shift": "Morning",
+      "subjects": [
+        "Pre Math II",
+        "Expository Writing",
+        "Discrete Structures",
+        "Object Oriented Programming-Lab",
+        "Object Oriented Programming",
+        "Ideology and Constitution of Pakistan",
+        "Software Engineering",
+        "Calculus & Analytical Geometry"
+      ]
+    },
+    {
+      "code": "BSSE-3rd (A)",
+      "program": "BSSE",
+      "department": "Software Engineering",
+      "semester": 3,
+      "strength": 40,
+      "shift": "Morning",
+      "subjects": [
+        "Computer Networks",
+        "Computer Networks-Lab",
+        "Data Structures",
+        "Data Structures-Lab",
+        "Intro. to Psychology",
+        "Holy Quran",
+        "Software Requirement Engineering-Lab",
+        "Software Requirement Engineering",
+        "Linear Algebra",
+        "Professional Practices"
+      ]
+    },
+    {
+      "code": "BSSE-3rd (B)",
+      "program": "BSSE",
+      "department": "Software Engineering",
+      "semester": 3,
+      "strength": 40,
+      "shift": "Morning",
+      "subjects": [
+        "Linear Algebra",
+        "Intro. to Psychology",
+        "Data Structures",
+        "Data Structures-Lab",
+        "Professional Practices",
+        "Software Requirement Engineering",
+        "Software Requirement Engineering-Lab",
+        "Holy Quran",
+        "Computer Networks",
+        "Computer Networks-Lab"
+      ]
+    },
+    {
+      "code": "BSSE-4th",
+      "program": "BSSE",
+      "department": "Software Engineering",
+      "semester": 4,
+      "strength": 45,
+      "shift": "Morning",
+      "subjects": [
+        "Entrepreneurship",
+        "Software Design Architecture",
+        "Digital Logic Design",
+        "Digital Logic Lab",
+        "Database Systems",
+        "Database Systems Lab",
+        "Civics and Community Engagement",
+        "Operating System",
+        "Operating System Lab"
+      ]
+    },
+    {
+      "code": "BSSE-5th (A)",
+      "program": "BSSE",
+      "department": "Software Engineering",
+      "semester": 5,
+      "strength": 40,
+      "shift": "Morning",
+      "subjects": [
+        "Human Computer Interaction & Computer Graphics",
+        "HCI & CG Lab",
+        "Analysis of Algorithm",
+        "Software Construction and Development",
+        "Software Construction & Devel. Lab",
+        "Digital Logic Design",
+        "Digital Logic Lab",
+        "Web Engineering",
+        "Web Engineering Lab",
+        "Computer Networks",
+        "Computer Networks-Lab"
+      ]
+    },
+    {
+      "code": "BSSE-5th (B)",
+      "program": "BSSE",
+      "department": "Software Engineering",
+      "semester": 5,
+      "strength": 40,
+      "shift": "Morning",
+      "subjects": [
+        "Digital Logic Design",
+        "Digital Logic Lab",
+        "Computer Networks",
+        "Computer Networks-Lab",
+        "Software Construction and Development",
+        "Software Construction & Devel. Lab",
+        "Human Computer Interaction & Computer Graphics",
+        "HCI & CG Lab",
+        "Analysis of Algorithm",
+        "Web Engineering",
+        "Web Engineering-Lab"
+      ]
+    },
+    {
+      "code": "BSSE-6th",
+      "program": "BSSE",
+      "department": "Software Engineering",
+      "semester": 6,
+      "strength": 44,
+      "shift": "Morning",
+      "subjects": [
+        "FYP Lab",
+        "Technical & Business Writing",
+        "Artificial Intelligence",
+        "Artificial Intelligence-Lab",
+        "Visual Programming",
+        "Visual Programming-Lab",
+        "Mobile Application Development",
+        "Mobile Application Development-Lab",
+        "Probability & Statistics",
+        "Software Quality Engineering",
+        "Software Quality Engineering-Lab"
+      ]
+    },
+    {
+      "code": "BSSE-7th",
+      "program": "BSSE",
+      "department": "Software Engineering",
+      "semester": 7,
+      "strength": 38,
+      "shift": "Morning",
+      "subjects": [
+        "Software Project Management",
+        "Software Project Management-Lab",
+        "Parallel and Distributed Computing",
+        "Parallel and Distributed Computing-Lab",
+        "Computer Organization & Assembly Language",
+        "Computer Organization & Assembly Language-Lab",
+        "Software Testing",
+        "Software Testing-Lab",
+        "Final Year Project",
+        "Web Engineering",
+        "Web Engineering-Lab"
+      ]
+    },
+    {
+      "code": "BSSE-8th",
+      "program": "BSSE",
+      "department": "Software Engineering",
+      "semester": 8,
+      "strength": 36,
+      "shift": "Morning",
+      "subjects": [
+        "Game Application Development-Lab",
+        "Chinese Foreign Language",
+        "Application Development",
+        "Professional Practices",
+        "Final Year Project"
+      ]
+    },
+    {
+      "code": "BSIT-1st",
+      "program": "BSIT",
+      "department": "Information Technology",
+      "semester": 1,
+      "strength": 54,
+      "shift": "Morning",
+      "subjects": [
+        "AICT",
+        "AICT-Lab",
+        "Applied Physics",
+        "Applied Phy/DLD Lab",
+        "Programming Fundamentals",
+        "Programming Fundamentals-Lab",
+        "Functional English",
+        "Pre Math-1",
+        "Pakistan Studies",
+        "Islamic Studies"
+      ]
+    },
+    {
+      "code": "BSIT-2nd",
+      "program": "BSIT",
+      "department": "Information Technology",
+      "semester": 2,
+      "strength": 45,
+      "shift": "Morning",
+      "subjects": [
+        "Pre Math II",
+        "Expository Writing",
+        "Discrete Structures",
+        "Object Oriented Programming-Lab",
+        "Object Oriented Programming",
+        "Ideology and Constitution of Pakistan",
+        "Software Engineering",
+        "Calculus & Analytical Geometry"
+      ]
+    },
+    {
+      "code": "BSIT-3rd",
+      "program": "BSIT",
+      "department": "Information Technology",
+      "semester": 3,
+      "strength": 42,
+      "shift": "Morning",
+      "subjects": [
+        "Intro. to Psychology",
+        "Data Structures",
+        "Data Structures-Lab",
+        "Linear Algebra",
+        "Holy Quran",
+        "Computer Networks",
+        "Computer Networks-Lab",
+        "Digital Logic Design",
+        "Digital Logic Lab",
+        "Professional Practices"
+      ]
+    },
+    {
+      "code": "BSIT-4th",
+      "program": "BSIT",
+      "department": "Information Technology",
+      "semester": 4,
+      "strength": 44,
+      "shift": "Morning",
+      "subjects": [
+        "Software Requirement Engineering",
+        "Software Requirement Engineering-Lab",
+        "Entrepreneurship",
+        "Database Systems",
+        "Database Systems Lab",
+        "Civics and Community Engagement",
+        "Multivariable Calculus",
+        "Operating System",
+        "Operating System Lab",
+        "FYP Lab"
+      ]
+    },
+    {
+      "code": "BSIT-5th",
+      "program": "BSIT",
+      "department": "Information Technology",
+      "semester": 5,
+      "strength": 40,
+      "shift": "Morning",
+      "subjects": [
+        "Applied Phy/DLD Lab",
+        "Analysis of Algorithm",
+        "System & Network Administration",
+        "System & Network Administration-Lab",
+        "Database Administration & Management",
+        "Database Administration & Management-Lab",
+        "Information Security",
+        "Information Security Lab",
+        "Digital Marketing",
+        "Digital Logic Design"
+      ]
+    },
+    {
+      "code": "BSIT-6th",
+      "program": "BSIT",
+      "department": "Information Technology",
+      "semester": 6,
+      "strength": 40,
+      "shift": "Morning",
+      "subjects": [
+        "IT Infrastructure",
+        "IT Infrastructure-Lab",
+        "Mobile Application Development",
+        "Mobile Application Development-Lab",
+        "Probability & Statistics",
+        "Technical & Business Writing",
+        "Artificial Intelligence",
+        "Artificial Intelligence-Lab",
+        "Web Technologies",
+        "Web Technologies-Lab",
+        "FYP Lab"
+      ]
+    },
+    {
+      "code": "BSIT-7th",
+      "program": "BSIT",
+      "department": "Information Technology",
+      "semester": 7,
+      "strength": 38,
+      "shift": "Morning",
+      "subjects": [
+        "Parallel and Distributed Computing",
+        "Parallel and Distributed Computing-Lab",
+        "Virtual System Services",
+        "Virtual System Services Lab",
+        "Software Project Management",
+        "Software Project Management-Lab",
+        "Internet of Things",
+        "Computer Organization & Assembly Language",
+        "Computer Organization & Assembly Language-Lab",
+        "Final Year Project"
+      ]
+    },
+    {
+      "code": "BSIT-8th",
+      "program": "BSIT",
+      "department": "Information Technology",
+      "semester": 8,
+      "strength": 35,
+      "shift": "Morning",
+      "subjects": [
+        "Fundamentals of DevOps",
+        "Chinese Foreign Language",
+        "Professional Practices",
+        "Final Year Project"
+      ]
+    }
+  ],
+  "course_teacher_index": {
+    "accounting fundamentals": [
+      "Mr. Muhammad Mounas Samim"
+    ],
+    "advance statistics": [
+      "Ms. Misbah Chaudhry",
+      "Dr. Aqsa Nazir"
+    ],
+    "advance statistics-lab": [
+      "Ms. Misbah Chaudhry",
+      "Dr. Aqsa Nazir"
+    ],
+    "advanced dbms": [
+      "Ms. Bushra Majeed"
+    ],
+    "advanced dbms-lab": [
+      "Ms. Bushra Majeed"
+    ],
+    "advanced programming (vp)": [
+      "Mr. Zubair Afzal"
+    ],
+    "advanced programming (vp)-lab": [
+      "Mr. Zubair Afzal"
+    ],
+    "aict": [
+      "Dr. Muhammad Arslan Rauf",
+      "Ms. Ayesha Ayub",
+      "Ms. Kainat Amjad",
+      "Ms. Rabia Maqbool"
+    ],
+    "aict-lab": [
+      "Ms. Faiza",
+      "Ms. Kainat Amjad",
+      "Ms. Sehar Elahi",
+      "Ms. Wajiha Saleem",
+      "Ms. Rabia Maqbool"
+    ],
+    "analysis of algorithm": [
+      "Dr. Muhammad Pervez Akhtar",
+      "Mr. Naveed Anjum",
+      "Mr. Usman Rasheed",
+      "Ms. Kainat Amjad"
+    ],
+    "ann & dl": [
+      "Ms. Naila Nawaz"
+    ],
+    "ann & dl-lab": [
+      "Ms. Naila Nawaz"
+    ],
+    "application development": [
+      "Mr. Ahsan Aftab"
+    ],
+    "applied physics": [
+      "Dr. Tahira Ahmed"
+    ],
+    "applied physics lab": [
+      "Dr. Tahira Ahmed"
+    ],
+    "artificial intelligence": [
+      "Mr. Awais Shaukat",
+      "Mr. Usama Shazore"
+    ],
+    "artificial intelligence-lab": [
+      "Mr. Usama Shazore",
+      "Ms. Noor Eman"
+    ],
+    "automata theory": [
+      "Mr. Muhammad Sami Aqeel",
+      "Ms. Kalsoom Fatima"
+    ],
+    "calculus & analytical geometry": [
+      "Dr. Aqsa Nazir",
+      "Dr. Rabia"
+    ],
+    "chinese foreign language": [
+      "Mr. Muhammad Arshad"
+    ],
+    "civics & community engagement": [
+      "Ms. Tayyeba Shahzadi",
+      "Ms. Fatima Nisar"
+    ],
+    "coal": [
+      "Mr. Awais Shaukat",
+      "Mr. Usman Rasheed",
+      "Ms. Sana Saeed"
+    ],
+    "coal-lab": [
+      "Ms. Sana Saeed",
+      "Ms. Sehar Elahi",
+      "Mr. Usman Rasheed"
+    ],
+    "compiler construction": [
+      "Ms. Kalsoom Fatima"
+    ],
+    "compiler construction-lab": [
+      "Ms. Kalsoom Fatima"
+    ],
+    "computer architecture": [
+      "Ms. Sajeela Bano"
+    ],
+    "computer architecture-lab": [
+      "Ms. Sajeela Bano"
+    ],
+    "computer networks": [
+      "Dr. Muhammad Arslan Rauf",
+      "Ms. Hina Zafar",
+      "Ms. Naila Batool",
+      "Ms. Saba Akram"
+    ],
+    "computer networks-lab": [
+      "Ms. Naila Batool",
+      "Ms. Saba Akram"
+    ],
+    "data structures": [
+      "Mr. Aized Amin Soofi",
+      "Mr. Asad Shakoor",
+      "Mr. H.M. Adnan Asghar",
+      "Ms. Bushra Majeed"
+    ],
+    "data structures-lab": [
+      "Mr. Asad Shakoor",
+      "Mr. H.M. Adnan Asghar",
+      "Mr. Salman Shahid",
+      "Mr. Syead Ali Hamza"
+    ],
+    "database administration & management": [
+      "Mr. Asad Shakoor"
+    ],
+    "database administration & management-lab": [
+      "Mr. Asad Shakoor"
+    ],
+    "database systems": [
+      "Mr. Muhammad Azeem",
+      "Mr. Salman Khizer",
+      "Ms. Bushra Majeed"
+    ],
+    "database systems-lab": [
+      "Mr. Salman Shahid",
+      "Ms. Faiza",
+      "Ms. Rabia Maqbool"
+    ],
+    "digital logic design": [
+      "Mr. Awais Shaukat",
+      "Ms. Kalsoom Fatima",
+      "Ms. Kainat Amjad",
+      "Ms. Sana Saeed"
+    ],
+    "digital logic design-lab": [
+      "Mr. Awais Shaukat",
+      "Ms. Noor Eman",
+      "Ms. Sehar Elahi",
+      "Ms. Kainat Amjad",
+      "Ms. Sana Saeed"
+    ],
+    "digital marketing": [
+      "Mr. Muhammad Azeem",
+      "Mr. Rao Umer Farooq",
+      "Ms. Ayesha Ayub",
+      "Ms. Sara Naeem"
+    ],
+    "discrete structures": [
+      "Dr. Muhammad Abdul Basit",
+      "Mr. Rao Umer Farooq"
+    ],
+    "economics for computing": [
+      "Mr. Hassan Raza"
+    ],
+    "entrepreneurship": [
+      "Ms. Saba Tanveer"
+    ],
+    "expository writing": [
+      "Ms. Mahin Bhatti",
+      "Ms. Rubeela Alam"
+    ],
+    "fehm-e-quran": [
+      "Dr. Innayat Ullah"
+    ],
+    "fq ii": [
+      "Ms. Sara Naeem",
+      "Dr. Innayat Ullah"
+    ],
+    "functional english": [
+      "Ms. Mahin Bhatti",
+      "Ms. Maida Zafar",
+      "Ms. Rubeela Alam",
+      "Ms. Zubia Shakeel"
+    ],
+    "fundamentals of devops": [
+      "Dr. Naeem Raza"
+    ],
+    "fyp lab": [
+      "Mr. Salman Shahid"
+    ],
+    "game application development-lab": [
+      "Mr. Ahsan Aftab"
+    ],
+    "hci & computer graphics": [
+      "Ms. Bushra Majeed",
+      "Mr. Muhammad Umar"
+    ],
+    "hci & computer graphics-lab": [
+      "Ms. Noor Eman",
+      "Mr. Muhammad Umar"
+    ],
+    "ideology and constitution of pakistan": [
+      "Dr. Muhammad Nawaz"
+    ],
+    "information security": [
+      "Mr. Rao Umer Farooq"
+    ],
+    "information security-lab": [
+      "Mr. Rao Umer Farooq"
+    ],
+    "internet of things (iot)": [
+      "Dr. Naeem Raza",
+      "Mr. Usman Rasheed"
+    ],
+    "intro. to psychology": [
+      "Ms. Aneela Nazir",
+      "Ms. Tayyeba Shahzadi"
+    ],
+    "islamic studies": [
+      "Mr. Kaleem Abbas"
+    ],
+    "it infrastructure": [
+      "Ms. Ambreen Ramay"
+    ],
+    "it infrastructure-lab": [
+      "Ms. Ambreen Ramay"
+    ],
+    "kr & r": [
+      "Mr. Zubair Afzal"
+    ],
+    "kr & r-lab": [
+      "Mr. Salman Shahid"
+    ],
+    "linear algebra": [
+      "Dr. Rabia",
+      "Ms. Nousheen Zafar",
+      "Ms. Tayyeba Shahzadi"
+    ],
+    "machine learning": [
+      "Ms. Saira Ishtiaq"
+    ],
+    "machine learning-lab": [
+      "Ms. Saira Ishtiaq"
+    ],
+    "mobile application development": [
+      "Mr. Ehtisham Hassan",
+      "Mr. Zubair Afzal"
+    ],
+    "mobile application development-lab": [
+      "Mr. Ehtisham Hassan",
+      "Mr. Zubair Afzal"
+    ],
+    "multivariable calculus": [
+      "Dr. Muhammad Abdul Basit",
+      "Ms. Nousheen Zafar",
+      "Ms. Tayyeba Shahzadi"
+    ],
+    "object oriented programming": [
+      "Mr. Hamid Nawaz",
+      "Ms. Sara Naeem"
+    ],
+    "object oriented programming-lab": [
+      "Mr. Hamid Nawaz",
+      "Ms. Sehar Elahi"
+    ],
+    "operating system": [
+      "Mr. Hamid Nawaz",
+      "Ms. Ayesha Ayub"
+    ],
+    "operating system-lab": [
+      "Ms. Ayesha Ayub",
+      "Ms. Faiza"
+    ],
+    "p&dc": [
+      "Ms. Hina Zafar",
+      "Ms. Naila Nawaz"
+    ],
+    "p&dc-lab": [
+      "Ms. Faiza",
+      "Ms. Hina Zafar"
+    ],
+    "pakistan studies": [
+      "Dr. Muhammad Arslan Rauf",
+      "Dr. Muhammad Nawaz"
+    ],
+    "pre math-i": [
+      "Dr. Aqsa Nazir"
+    ],
+    "pre math-ii": [
+      "Dr. Aqsa Nazir"
+    ],
+    "probability & statistics": [
+      "Dr. Aqsa Nazir",
+      "Ms. Misbah Chaudhry"
+    ],
+    "professional practices": [
+      "Mr. Asad Shakoor",
+      "Mr. Hamid Nawaz",
+      "Mr. Naveed Anjum",
+      "Mr. Usama Shazore",
+      "Ms. Ayesha Ayub",
+      "Ms. Sara Naeem",
+      "Ms. Sehrish Maqbool"
+    ],
+    "programming for ai": [
+      "Ms. Saira Ishtiaq"
+    ],
+    "programming for ai-lab": [
+      "Ms. Saira Ishtiaq"
+    ],
+    "programming fundamentals": [
+      "Mr. Muhammad Sami Aqeel",
+      "Ms. Naila Nawaz",
+      "Ms. Sehrish Maqbool"
+    ],
+    "programming fundamentals-lab": [
+      "Mr. Muhammad Sami Aqeel",
+      "Ms. Noor Eman",
+      "Mr. H.M. Adnan Asghar",
+      "Mr. Usama Shazore"
+    ],
+    "software const. & devel.": [
+      "Ms. Rabia Maqbool"
+    ],
+    "software const. & devel.-lab": [
+      "Ms. Rabia Maqbool"
+    ],
+    "software design architecture": [
+      "Mr. Salman Khizer"
+    ],
+    "software engineering": [
+      "Mr. Salman Khizer",
+      "Mr. Subhan Arif",
+      "Ms. Kalsoom Fatima"
+    ],
+    "software project management": [
+      "Mr. Ehtisham Hassan"
+    ],
+    "software project management-lab": [
+      "Mr. Ehtisham Hassan"
+    ],
+    "software quality engineering": [
+      "Mr. Muhammad Umar"
+    ],
+    "software quality engineering-lab": [
+      "Mr. Muhammad Umar"
+    ],
+    "software requirement engineering": [
+      "Mr. Muhammad Umer Ghani"
+    ],
+    "software requirement engineering-lab": [
+      "Mr. Muhammad Umer Ghani"
+    ],
+    "software testing": [
+      "Ms. Saba Akram",
+      "Mr. Naveed Anjum"
+    ],
+    "software testing-lab": [
+      "Ms. Saba Akram",
+      "Mr. Naveed Anjum"
+    ],
+    "statistics and probability": [
+      "Ms. Misbah Chaudhry",
+      "Dr. Aqsa Nazir"
+    ],
+    "system & network administration": [
+      "Ms. Ambreen Ramay"
+    ],
+    "system & network administration-lab": [
+      "Ms. Ambreen Ramay"
+    ],
+    "technical & business writing": [
+      "Ms. Aneela Zaheer",
+      "Ms. Tehmina Tahi"
+    ],
+    "virtual system services": [
+      "Ms. Ambreen Ramay"
+    ],
+    "virtual system services-lab": [
+      "Ms. Ambreen Ramay"
+    ],
+    "visual programming": [
+      "Mr. Usama Shazore"
+    ],
+    "visual programming-lab": [
+      "Mr. Usama Shazore"
+    ],
+    "web engineering": [
+      "Mr. Ahsan Aftab",
+      "Ms. Naila Nawaz"
+    ],
+    "web engineering-lab": [
+      "Mr. Ahsan Aftab",
+      "Mr. Syead Ali Hamza"
+    ],
+    "web technologies": [
+      "Ms. Naila Batool"
+    ],
+    "web technologies-lab": [
+      "Ms. Naila Batool"
+    ],
+    "web technology": [
+      "Mr. Muhammad Azeem"
+    ],
+    "web technology-lab": [
+      "Mr. Syead Ali Hamza"
+    ]
+  }
+}
