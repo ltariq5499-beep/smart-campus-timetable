@@ -1,0 +1,28 @@
+# Member 1 - Core and Scheduler
+/main.py @ltariq5499-beep
+/app/main_window.py @ltariq5499-beep
+/app/dsa/scheduler.py @ltariq5499-beep
+/app/pages/dashboard_page.py @ltariq5499-beep
+/app/theme.py @ltariq5499-beep
+/app/icons.py @ltariq5499-beep
+
+# Member 2 - Data Structures
+/app/dsa/structures.py @msubhan3745-pixel
+/app/dsa/class_ledger.py @msubhan3745-pixel
+/app/dsa/__init__.py @msubhan3745-pixel
+/app/pages/room_change_page.py @msubhan3745-pixel
+/app/pages/entered_classes_page.py @msubhan3745-pixel
+/tests/test_dsa.py @msubhan3745-pixel
+
+# Member 3 - User Interface
+/app/components/ @msufwan010-cmyk
+/app/pages/class_data_entry_page.py @msufwan010-cmyk
+/app/pages/module_preview_page.py @msufwan010-cmyk
+
+# Member 4 - Data, Export and Tests
+/app/data/ @villanawan
+/app/timetable_export.py @villanawan
+/app/pages/timetable_page.py @villanawan
+/tests/test_auto_assign.py @villanawan
+/tests/test_timetable_scheduler.py @villanawan
+/new.py @villanawan
