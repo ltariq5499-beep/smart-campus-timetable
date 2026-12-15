@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">NUML Smart Campus Management System UI Preview</title>
+  <desc id="desc">Dashboard preview showing NUML Faisalabad Campus, Smart Timetable Management System, 64 teachers, 32 classrooms, 0 scheduled classes and 32 available rooms.</desc>
+  <defs>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b2a5b"/>
+      <stop offset="1" stop-color="#1565c0"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0b2a5b" flood-opacity="0.14"/>
+    </filter>
+    <style>
+      .font { font-family: Arial, Helvetica, sans-serif; }
+      .small { font-size: 15px; }
+      .muted { fill: #5b6b82; }
+      .white { fill: #ffffff; }
+    </style>
+  </defs>
+
+  <!-- App window -->
+  <rect x="0" y="0" width="1200" height="675" rx="18" fill="#eef3f9"/>
+  <rect x="0" y="0" width="1200" height="675" rx="18" fill="none" stroke="#c9d6e5" stroke-width="2"/>
+
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="250" height="675" fill="#0b2a5b"/>
+  <path d="M0 18 Q0 0 18 0 L250 0 L250 675 L18 675 Q0 675 0 657 Z" fill="#0b2a5b"/>
+  <circle cx="48" cy="52" r="26" fill="#ffffff"/>
+  <text x="48" y="60" text-anchor="middle" class="font" font-size="20" font-weight="700" fill="#0b2a5b">N</text>
+  <text x="86" y="48" class="font white" font-size="20" font-weight="700">NUML</text>
+  <text x="86" y="70" class="font" font-size="13" fill="#bcd3f2">Faisalabad Campus</text>
+
+  <g class="font" font-size="16">
+    <rect x="18" y="112" width="214" height="46" rx="10" fill="#1565c0"/>
+    <text x="42" y="141" class="white" font-weight="700">▦&#160;&#160;Dashboard</text>
+    <text x="42" y="196" fill="#dbeafe">✎&#160;&#160;Class Data Entry</text>
+    <text x="42" y="246" fill="#dbeafe">☰&#160;&#160;Entered Classes</text>
+    <text x="42" y="296" fill="#dbeafe">▤&#160;&#160;Timetable</text>
+    <text x="42" y="346" fill="#dbeafe">♟&#160;&#160;Teachers</text>
+    <text x="42" y="396" fill="#dbeafe">▥&#160;&#160;Classes &amp; Sections</text>
+    <text x="42" y="446" fill="#dbeafe">⌂&#160;&#160;Classrooms</text>
+    <text x="42" y="496" fill="#dbeafe">⇄&#160;&#160;Room Change</text>
+    <text x="42" y="546" fill="#dbeafe">⚙&#160;&#160;Settings</text>
+  </g>
+  <text x="28" y="632" class="font" font-size="12" fill="#93b4dd">Fall 2026 • Data Structures Project</text>
+
+  <!-- Header -->
+  <rect x="250" y="0" width="950" height="112" fill="url(#headerGrad)"/>
+  <text x="292" y="48" class="font white" font-size="30" font-weight="700">NUML Faisalabad Campus</text>
+  <text x="292" y="80" class="font" font-size="19" fill="#dbeafe">Smart Timetable Management System</text>
+  <rect x="1006" y="34" width="150" height="42" rx="21" fill="#ffffff" opacity="0.16"/>
+  <text x="1081" y="61" text-anchor="middle" class="font white" font-size="15" font-weight="700">● Available</text>
+
+  <!-- Cards -->
+  <g class="font" filter="url(#shadow)">
+    <rect x="292" y="142" width="196" height="132" rx="16" fill="#ffffff"/>
+    <rect x="512" y="142" width="196" height="132" rx="16" fill="#ffffff"/>
+    <rect x="732" y="142" width="196" height="132" rx="16" fill="#ffffff"/>
+    <rect x="952" y="142" width="196" height="132" rx="16" fill="#ffffff"/>
+  </g>
+  <g class="font">
+    <circle cx="330" cy="180" r="20" fill="#e3f0ff"/><text x="330" y="187" text-anchor="middle" font-size="19" fill="#1565c0">♟</text>
+    <text x="316" y="226" font-size="34" font-weight="700" fill="#0b2a5b">64</text>
+    <text x="316" y="252" class="small muted">Total Teachers</text>
+
+    <circle cx="550" cy="180" r="20" fill="#e8f7ee"/><text x="550" y="187" text-anchor="middle" font-size="19" fill="#1b8a4b">⌂</text>
+    <text x="536" y="226" font-size="34" font-weight="700" fill="#0b2a5b">32</text>
+    <text x="536" y="252" class="small muted">Total Classrooms</text>
+
+    <circle cx="770" cy="180" r="20" fill="#fff3e0"/><text x="770" y="187" text-anchor="middle" font-size="19" fill="#e67e00">▤</text>
+    <text x="756" y="226" font-size="34" font-weight="700" fill="#0b2a5b">0</text>
+    <text x="756" y="252" class="small muted">Scheduled Classes</text>
+
+    <circle cx="990" cy="180" r="20" fill="#e8f7ee"/><text x="990" y="187" text-anchor="middle" font-size="19" fill="#1b8a4b">✓</text>
+    <text x="976" y="226" font-size="34" font-weight="700" fill="#0b2a5b">32</text>
+    <text x="976" y="252" class="small muted">Available Rooms</text>
+  </g>
+
+  <!-- Timetable panel -->
+  <rect x="292" y="304" width="856" height="322" rx="16" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="324" y="344" class="font" font-size="21" font-weight="700" fill="#0b2a5b">Weekly Timetable</text>
+  <text x="324" y="368" class="font small muted">Monday–Friday • Period 1–9 • Auto-assign teacher, room, day and period</text>
+  <rect x="930" y="322" width="186" height="40" rx="10" fill="#1565c0"/>
+  <text x="1023" y="347" text-anchor="middle" class="font white" font-size="14" font-weight="700">Generate Timetable</text>
+
+  <!-- Grid header -->
+  <g class="font" font-size="13" font-weight="700">
+    <rect x="324" y="390" width="104" height="38" fill="#0b2a5b"/>
+    <rect x="428" y="390" width="688" height="38" fill="#123f7d"/>
+    <text x="376" y="414" text-anchor="middle" class="white">Day</text>
+    <text x="465" y="414" text-anchor="middle" class="white">P1</text>
+    <text x="541" y="414" text-anchor="middle" class="white">P2</text>
+    <text x="618" y="414" text-anchor="middle" class="white">P3</text>
+    <text x="694" y="414" text-anchor="middle" class="white">P4</text>
+    <text x="770" y="414" text-anchor="middle" class="white">P5</text>
+    <text x="847" y="414" text-anchor="middle" class="white">P6</text>
+    <text x="923" y="414" text-anchor="middle" class="white">P7</text>
+    <text x="1000" y="414" text-anchor="middle" class="white">P8</text>
+    <text x="1076" y="414" text-anchor="middle" class="white">P9</text>
+  </g>
+
+  <!-- Grid rows -->
+  <g class="font" font-size="13">
+    <g stroke="#dbe5f1">
+      <path d="M324 428 H1116 M324 466 H1116 M324 504 H1116 M324 542 H1116 M324 580 H1116"/>
+      <path d="M428 390 V580 M504 390 V580 M581 390 V580 M657 390 V580 M733 390 V580 M809 390 V580 M886 390 V580 M962 390 V580 M1039 390 V580"/>
+      <rect x="324" y="390" width="792" height="190" fill="none"/>
+    </g>
+    <rect x="428" y="428" width="153" height="38" fill="#e3f0ff"/>
+    <rect x="657" y="428" width="152" height="38" fill="#e8f7ee"/>
+    <rect x="504" y="466" width="153" height="38" fill="#fff3e0"/>
+    <rect x="809" y="504" width="229" height="38" fill="#e3f0ff"/>
+    <rect x="428" y="542" width="153" height="38" fill="#e8f7ee"/>
+
+    <text x="342" y="452" font-weight="700" fill="#0b2a5b">Monday</text>
+    <text x="342" y="490" font-weight="700" fill="#0b2a5b">Tuesday</text>
+    <text x="342" y="528" font-weight="700" fill="#0b2a5b">Wednesday</text>
+    <text x="342" y="566" font-weight="700" fill="#0b2a5b">Thursday</text>
+
+    <text x="504" y="452" text-anchor="middle" fill="#123f7d">Data Structures</text>
+    <text x="733" y="452" text-anchor="middle" fill="#146c3a">Free Lecture</text>
+    <text x="580" y="490" text-anchor="middle" fill="#9a5a00">Statistics</text>
+    <text x="923" y="528" text-anchor="middle" fill="#123f7d">Programming for AI Lab</text>
+    <text x="504" y="566" text-anchor="middle" fill="#146c3a">Digital Marketing</text>
+  </g>
+  <text x="324" y="608" class="font" font-size="13" fill="#5b6b82">Clash-free assignment • Labs in lab rooms • Download timetable as PDF / CSV</text>
+</svg>
