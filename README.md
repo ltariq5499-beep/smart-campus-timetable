@@ -1,5 +1,10 @@
 # NUML Smart Campus Management System
 
+## UI Preview
+
+![Smart Campus UI Preview](preview.png)
+
+
 PySide6 desktop app for NUML University Faisalabad (Fall 2026), built on
 custom DSA structures (linked lists, queue, stack, hash table, BST, trie,
 heap, conflict graph).
